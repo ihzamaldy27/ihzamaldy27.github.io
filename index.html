@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Latihan Soal SKD CPNS 2026 — TWK, TIU & TKP (Pembelajaran)</title>
+  <title>Latihan Soal SKD CPNS 2026 — TWK, TIU & TKP (Bank 90 Soal)</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,7 +38,7 @@
 <body class="min-h-screen flex flex-col antialiased">
   <!-- Top Notice Banner -->
   <div class="bg-amber-50 border-b border-amber-200 text-amber-900 text-xs sm:text-sm py-2 px-4 text-center">
-    <span class="font-semibold">Mode Pembelajaran:</span> Simulasi 15 soal SKD CPNS 2026 (5 TWK, 5 TIU, 5 TKP) berdasarkan kisi-kisi KepmenPANRB No. 674 Tahun 2026. Soal &amp; urutan opsi diacak otomatis setiap sesi.
+    <span class="font-semibold">Mode Pembelajaran:</span> Setiap sesi mengambil secara acak <strong>5 soal per bagian</strong> (total 15 soal) dari <strong>bank 30 soal TWK, 30 TIU, &amp; 30 TKP</strong> sesuai kisi-kisi KepmenPANRB No. 674 Tahun 2026.
   </div>
 
   <!-- Header -->
@@ -53,7 +53,7 @@
             Latihan Soal SKD CPNS 2026
           </h1>
           <p class="text-xs text-slate-500">
-            Terpisah per bagian: TWK (5) &bull; TIU (5) &bull; TKP (5)
+            Acak 5 dari 30 soal per bagian: TWK (5/30) &bull; TIU (5/30) &bull; TKP (5/30)
           </p>
         </div>
       </div>
@@ -101,11 +101,12 @@
     <!-- Section Info Bar -->
     <div id="section-banner" class="mb-5 bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
       <div>
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span id="section-pill" class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide"></span>
           <span class="text-xs text-slate-500" id="section-rule"></span>
         </div>
         <h2 id="section-title" class="text-lg sm:text-xl font-bold text-slate-900 mt-1"></h2>
+        <p class="text-xs text-slate-500 mt-0.5" id="section-pool-info"></p>
       </div>
       <div class="flex items-center gap-3 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 shrink-0">
         <div>
@@ -144,19 +145,20 @@
   <footer class="bg-white border-t border-slate-200 mt-10 py-5 px-4">
     <div class="max-w-4xl mx-auto text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
       <p>
-        Dibuat khusus untuk pembelajaran SKD CPNS 2026 &bull; Mengacu pada kisi-kisi KepmenPANRB No. 674 Tahun 2026.
+        Dibuat khusus untuk pembelajaran SKD CPNS 2026 &bull; Bank 90 soal (30 TWK, 30 TIU, 30 TKP) mengacu pada KepmenPANRB No. 674 Tahun 2026.
       </p>
       <p>
-        Sumber soal &amp; pembahasan:
-        <a href="https://www.drillo.id/blog/latihan-soal-skd-cpns-2026" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">
-          Drillo.id — Latihan Soal SKD CPNS 2026/2027
-        </a>
+        Sumber soal:
+        <a href="https://www.drillo.id/blog/latihan-soal-skd-cpns-2026" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">Drillo.id</a>
+        &amp;
+        <a href="https://tes-cpns.com/artikel/kumpulan-50-soal-twk-cpns-2026-kunci-jawaban-pembahasan" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">Tes-CPNS.com</a>
       </p>
     </div>
   </footer>
 
   <script>
-    // Bank soal SKD CPNS 2026 (5 TWK, 5 TIU, 5 TKP = 15 Soal)
+    // Bank soal SKD CPNS 2026: 30 TWK, 30 TIU, 30 TKP (Total 90 Soal)
+    // Setiap sesi mengambil secara acak 5 soal per bagian (total 15 soal tampil)
     const QUESTION_BANK = {
       TWK: [
         {
@@ -170,8 +172,8 @@
             { text: 'Pasal 36B', isCorrect: false },
             { text: 'Pasal 36C', isCorrect: false }
           ],
-          explanation: 'Pasal 35 UUD 1945 mengatur bendera negara, Pasal 36 mengatur bahasa negara, Pasal 36A mengatur lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, Pasal 36B mengatur lagu kebangsaan, dan Pasal 36C menyatakan ketentuan lebih lanjut diatur dengan undang-undang.',
-          tip: 'Hafalkan urutan Pasal 35 hingga 36C secara berurutan: Bendera (35), Bahasa (36), Lambang (36A), Lagu Kebangsaan (36B), dan Ketentuan Lanjutan (36C).'
+          explanation: 'Pasal 35 UUD 1945 mengatur bendera negara, Pasal 36 bahasa negara, Pasal 36A lambang negara Garuda Pancasila dan semboyan Bhinneka Tunggal Ika, Pasal 36B lagu kebangsaan, dan Pasal 36C menyatakan ketentuan lebih lanjut diatur undang-undang.',
+          tip: 'Hafalkan urutan Pasal 35–36C: Bendera (35), Bahasa (36), Lambang (36A), Lagu Kebangsaan (36B), Ketentuan Lanjutan (36C).'
         },
         {
           id: 'twk-2',
@@ -184,13 +186,13 @@
             { text: 'Batang Tubuh UUD 1945 Pasal 1', isCorrect: false },
             { text: 'Ketetapan MPR tentang Pancasila', isCorrect: false }
           ],
-          explanation: 'Piagam Jakarta (22 Juni 1945) dan pidato Ir. Soekarno (1 Juni 1945) merupakan bagian dari sejarah perumusan Pancasila. Rumusan yang sah secara konstitusional dan berlaku sebagai dasar negara adalah yang tercantum dalam alinea keempat Pembukaan UUD 1945 yang disahkan PPKI pada 18 Agustus 1945.',
-          tip: 'Bedakan antara proses sejarah perumusan (1 Juni & 22 Juni 1945) dengan pengesahan konstitusional resmi oleh PPKI (18 Agustus 1945).'
+          explanation: 'Piagam Jakarta (22 Juni 1945) dan pidato 1 Juni 1945 merupakan bagian dari sejarah perumusan, sedangkan rumusan yang sah dan berlaku secara konstitusional tercantum dalam alinea keempat Pembukaan UUD 1945 yang disahkan PPKI pada 18 Agustus 1945.',
+          tip: 'Bedakan proses perumusan historis dengan naskah konstitusional yang disahkan PPKI pada 18 Agustus 1945.'
         },
         {
           id: 'twk-3',
           submateri: 'Bela Negara',
-          question: 'Berikut yang tidak termasuk nilai dasar bela negara adalah ....',
+          question: 'Berikut yang tidak termasuk nilai dasar bela negara menurut UU Nomor 23 Tahun 2019 adalah ....',
           options: [
             { text: 'Cinta tanah air', isCorrect: false },
             { text: 'Setia kepada Pancasila sebagai ideologi negara', isCorrect: false },
@@ -198,8 +200,8 @@
             { text: 'Memiliki kemampuan awal bela negara', isCorrect: false },
             { text: 'Loyal kepada organisasi tempat bekerja di atas kepentingan negara', isCorrect: true }
           ],
-          explanation: 'Berdasarkan UU Nomor 23 Tahun 2019, lima nilai dasar bela negara meliputi: (1) cinta tanah air, (2) sadar berbangsa dan bernegara, (3) setia pada Pancasila sebagai ideologi negara, (4) rela berkorban untuk bangsa dan negara, serta (5) kemampuan awal bela negara. Menempatkan loyalitas organisasi di atas kepentingan negara bertentangan dengan semangat bela negara.',
-          tip: 'Perhatikan kata kunci negatif ("tidak termasuk") pada soal TWK dan ingat 5 nilai dasar bela negara sesuai UU No. 23 Tahun 2019.'
+          explanation: 'Lima nilai dasar bela negara dalam UU No. 23 Tahun 2019 adalah cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban untuk bangsa dan negara, serta kemampuan awal bela negara. Menempatkan organisasi di atas negara bertentangan dengan bela negara.',
+          tip: 'Cermati kata kunci negatif ("tidak termasuk") dan ingat kelima nilai dasar bela negara.'
         },
         {
           id: 'twk-4',
@@ -212,8 +214,8 @@
             { text: 'Menerima asalkan nilainya kecil', isCorrect: false },
             { text: 'Menyarankan pemohon memberikannya ke atasan', isCorrect: false }
           ],
-          explanation: 'Setiap pemberian yang berkaitan dengan jabatan dan berlawanan dengan kewajiban/tugas ASN termasuk gratifikasi, terlepas dari besar kecilnya nilai maupun apakah layanan sudah selesai. Sikap berintegritas adalah menolak dengan sopan, atau melaporkannya ke KPK / Unit Pengendali Gratifikasi (UPG) instansi apabila dalam keadaan terpaksa tidak dapat menolak.',
-          tip: 'Dalam soal integritas ASN, gratifikasi tidak dibenarkan meskipun layanan sudah selesai atau nilainya kecil.'
+          explanation: 'Pemberian yang berkaitan dengan jabatan termasuk gratifikasi, terlepas dari besar nilainya maupun apakah layanan sudah selesai. Sikap berintegritas adalah menolak dengan sopan atau melaporkannya ke KPK / Unit Pengendali Gratifikasi jika terpaksa tidak dapat menolak.',
+          tip: 'Gratifikasi tetap dilarang meskipun layanan telah selesai atau nilainya kecil.'
         },
         {
           id: 'twk-5',
@@ -226,8 +228,358 @@
             { text: 'Praktek', isCorrect: false },
             { text: 'Analisis', isCorrect: true }
           ],
-          explanation: 'Menurut Kamus Besar Bahasa Indonesia (KBBI), bentuk kata baku yang benar adalah "analisis" (bukan analisa), "apotek" (bukan apotik), "kualitas" (bukan kwalitas), dan "praktik" (bukan praktek).',
-          tip: 'Aspek Bahasa Indonesia tetap diujikan pada TWK SKD CPNS 2026; biasakan mengecek pasangan kata serapan baku di KBBI.'
+          explanation: 'Bentuk kata baku menurut KBBI adalah "analisis" (bukan analisa), "apotek" (bukan apotik), "kualitas" (bukan kwalitas), dan "praktik" (bukan praktek).',
+          tip: 'Periksa pola serapan akhiran -is/-ik pada kata baku KBBI.'
+        },
+        {
+          id: 'twk-6',
+          submateri: 'Nasionalisme',
+          question: 'Dalam masyarakat multikultural seperti Indonesia, nasionalisme dapat terancam apabila muncul sikap intoleransi antarumat beragama. Upaya paling efektif untuk menjaga nasionalisme dalam kondisi tersebut adalah ....',
+          options: [
+            { text: 'Membatasi aktivitas kelompok tertentu yang dianggap berpotensi menimbulkan konflik sosial', isCorrect: false },
+            { text: 'Menekankan identitas nasional melalui pengurangan simbol keagamaan di ruang publik', isCorrect: false },
+            { text: 'Menjadikan nilai agama mayoritas sebagai dasar utama kebijakan sosial nasional', isCorrect: false },
+            { text: 'Mendorong dialog, toleransi, dan penghormatan terhadap kebebasan beragama sesuai konstitusi', isCorrect: true },
+            { text: 'Menghindari pembahasan isu agama dalam kehidupan sosial demi menjaga stabilitas masyarakat', isCorrect: false }
+          ],
+          explanation: 'Indonesia dibangun di atas prinsip keberagaman yang dijamin konstitusi. Mendorong dialog, toleransi, dan penghormatan kebebasan beragama sesuai Pancasila dan UUD 1945 adalah langkah paling konstruktif dan tidak diskriminatif.',
+          tip: 'Pilih opsi yang seimbang: menjamin hak warga sesuai konstitusi dan mendorong dialog.'
+        },
+        {
+          id: 'twk-7',
+          submateri: 'Nasionalisme',
+          question: 'Seorang mahasiswa aktif di media sosial dan sering melihat konten yang merendahkan kelompok suku tertentu. Beberapa temannya ikut menyebarkan konten tersebut dengan alasan hanya bercanda. Sikap yang paling mencerminkan nasionalisme adalah ....',
+          options: [
+            { text: 'Ikut membagikan konten tersebut agar tidak dianggap berbeda dari teman-temannya', isCorrect: false },
+            { text: 'Diam saja karena candaan antarsuku merupakan hal biasa di media sosial', isCorrect: false },
+            { text: 'Menegur dengan sopan dan mengingatkan bahwa merendahkan suku tertentu dapat merusak persatuan', isCorrect: true },
+            { text: 'Membalas konten tersebut dengan hinaan kepada suku lain agar terlihat adil', isCorrect: false },
+            { text: 'Melaporkan semua teman ke pihak berwajib tanpa lebih dulu memberi pemahaman', isCorrect: false }
+          ],
+          explanation: 'Nasionalisme di ruang digital diwujudkan dengan berani menolak perilaku diskriminatif secara santun dan edukatif, bukan membiarkan atau membalas dengan hinaan.',
+          tip: 'Dahulukan pendekatan edukatif dan persuasif sebelum eskalasi.'
+        },
+        {
+          id: 'twk-8',
+          submateri: 'Nasionalisme',
+          question: 'Dalam sebuah diskusi kampus, muncul perdebatan tajam terkait perbedaan pilihan politik. Beberapa peserta mulai menyerang pribadi lawan diskusi dan membawa isu suku serta agama. Sikap yang paling tepat untuk menjaga nasionalisme adalah ....',
+          options: [
+            { text: 'Menghentikan diskusi karena perbedaan politik selalu menimbulkan konflik', isCorrect: false },
+            { text: 'Mengarahkan diskusi kembali pada gagasan dan mengingatkan pentingnya menghormati perbedaan', isCorrect: true },
+            { text: 'Membela kelompok yang memiliki pandangan politik sama agar terlihat solid', isCorrect: false },
+            { text: 'Menyebarkan potongan video diskusi agar kelompok lawan mendapat tekanan publik', isCorrect: false },
+            { text: 'Menghindari semua diskusi politik karena dapat melemahkan persatuan bangsa', isCorrect: false }
+          ],
+          explanation: 'Dalam negara demokrasi, perbedaan pendapat adalah hal wajar. Mengarahkan diskusi kembali ke substansi gagasan menjaga ruang demokrasi tetap sehat sekaligus merawat persatuan.',
+          tip: 'Hindari opsi yang mematikan ruang dialog atau memihak secara emosional.'
+        },
+        {
+          id: 'twk-9',
+          submateri: 'Nasionalisme',
+          question: 'Sebuah daerah mengalami konflik antara penduduk lokal dan pendatang karena isu persaingan ekonomi. Pemerintah daerah ingin mengambil langkah yang dapat menjaga persatuan tanpa mengabaikan keadilan sosial. Kebijakan yang paling tepat adalah ....',
+          options: [
+            { text: 'Membatasi pendatang agar tidak membuka usaha di wilayah tersebut', isCorrect: false },
+            { text: 'Mengutamakan penduduk lokal dalam semua kesempatan ekonomi tanpa mempertimbangkan kompetensi', isCorrect: false },
+            { text: 'Membuka forum dialog, memperkuat regulasi yang adil, dan menciptakan program ekonomi yang melibatkan kedua kelompok', isCorrect: true },
+            { text: 'Meminta pendatang meninggalkan wilayah tersebut untuk sementara waktu', isCorrect: false },
+            { text: 'Mengabaikan konflik karena persaingan ekonomi adalah hal biasa dalam masyarakat', isCorrect: false }
+          ],
+          explanation: 'Konflik sosial-ekonomi harus diselesaikan secara inklusif dan adil tanpa diskriminasi terhadap warga negara mana pun.',
+          tip: 'Cari kebijakan inklusif yang memadukan dialog, keadilan regulasi, dan kolaborasi.'
+        },
+        {
+          id: 'twk-10',
+          submateri: 'Nasionalisme',
+          question: 'Seorang siswa mendapat beasiswa ke luar negeri. Di sana, ia sering ditanya tentang berbagai persoalan di Indonesia. Sikap yang paling menunjukkan nasionalisme dewasa adalah ....',
+          options: [
+            { text: 'Menyatakan bahwa Indonesia tidak memiliki masalah agar citra negara selalu terlihat baik', isCorrect: false },
+            { text: 'Mengkritik Indonesia secara berlebihan agar dianggap objektif oleh teman-teman internasional', isCorrect: false },
+            { text: 'Menjelaskan keunggulan dan tantangan Indonesia secara seimbang serta menunjukkan optimisme untuk perbaikan', isCorrect: true },
+            { text: 'Menghindari semua pembicaraan tentang Indonesia karena takut salah bicara', isCorrect: false },
+            { text: 'Membandingkan Indonesia secara negatif dengan negara lain agar terlihat kritis', isCorrect: false }
+          ],
+          explanation: 'Nasionalisme yang matang mampu mencintai bangsa secara objektif—mengakui tantangan sekaligus menonjolkan potensi dan semangat perbaikan.',
+          tip: 'Sikap objektif dan optimis selalu lebih tepat daripada defensif mutlak atau merendahkan diri.'
+        },
+        {
+          id: 'twk-11',
+          submateri: 'Nasionalisme',
+          question: 'Di sebuah perusahaan, beberapa karyawan dari daerah berbeda sering menggunakan bahasa daerah masing-masing saat rapat bersama sehingga sebagian peserta merasa tidak dilibatkan. Sikap yang paling sesuai dengan semangat nasionalisme adalah ....',
+          options: [
+            { text: 'Melarang semua penggunaan bahasa daerah di lingkungan kerja', isCorrect: false },
+            { text: 'Menggunakan bahasa Indonesia dalam forum bersama agar semua peserta dapat memahami pembahasan', isCorrect: true },
+            { text: 'Membiarkan setiap kelompok menggunakan bahasa daerahnya masing-masing karena itu bagian dari budaya', isCorrect: false },
+            { text: 'Meminta kelompok minoritas menyesuaikan diri dengan bahasa daerah mayoritas', isCorrect: false },
+            { text: 'Menghindari rapat bersama agar tidak terjadi kesalahpahaman bahasa', isCorrect: false }
+          ],
+          explanation: 'Bahasa Indonesia berfungsi sebagai bahasa persatuan dalam forum lintas latar belakang agar tercipta komunikasi yang setara tanpa menghapus keberadaan bahasa daerah di luar forum.',
+          tip: 'Bahasa Indonesia adalah bahasa pemersatu pada forum formal/bersama.'
+        },
+        {
+          id: 'twk-12',
+          submateri: 'Nasionalisme',
+          question: 'Seorang warga menemukan berita palsu bahwa kelompok tertentu ingin memisahkan diri dari Indonesia dan sudah menyebar luas di grup keluarga. Sikap yang paling tepat adalah ....',
+          options: [
+            { text: 'Langsung menyebarkan berita tersebut agar masyarakat waspada', isCorrect: false },
+            { text: 'Membalas dengan berita lain yang menyerang kelompok tersebut', isCorrect: false },
+            { text: 'Mengecek kebenaran informasi melalui sumber resmi sebelum merespons atau membagikannya', isCorrect: true },
+            { text: 'Menghapus semua anggota grup yang membagikan berita tersebut', isCorrect: false },
+            { text: 'Mengabaikan berita itu karena hoaks tidak berdampak besar pada persatuan', isCorrect: false }
+          ],
+          explanation: 'Hoaks dapat memecah belah persatuan bangsa. Verifikasi fakta lewat sumber resmi mencegah penyebaran disinformasi dan provokasi.',
+          tip: 'Verifikasi informasi sebelum membagikan adalah langkah wajib di era digital.'
+        },
+        {
+          id: 'twk-13',
+          submateri: 'Integritas',
+          question: 'Seorang pegawai menerima hadiah mahal dari rekanan setelah membantu mempercepat proses administrasi proyek. Rekanan mengatakan hadiah itu hanya ucapan terima kasih. Sikap yang paling menunjukkan integritas adalah ....',
+          options: [
+            { text: 'Menerima hadiah karena pekerjaan sudah selesai dan tidak memengaruhi keputusan berikutnya', isCorrect: false },
+            { text: 'Menolak atau melaporkan hadiah tersebut sesuai aturan karena berpotensi menimbulkan konflik kepentingan', isCorrect: true },
+            { text: 'Menerima hadiah asal tidak diketahui oleh atasan langsung', isCorrect: false },
+            { text: 'Membagi hadiah dengan rekan kerja agar tidak dianggap menikmati sendiri', isCorrect: false },
+            { text: 'Menunda penerimaan hadiah sampai proyek benar-benar selesai', isCorrect: false }
+          ],
+          explanation: 'Hadiah dari rekanan berpotensi menimbulkan konflik kepentingan dan merusak objektivitas ASN. Menolak atau melaporkannya sesuai ketentuan adalah wujud integritas.',
+          tip: 'Hindari segala bentuk konflik kepentingan dengan rekanan.'
+        },
+        {
+          id: 'twk-14',
+          submateri: 'Integritas',
+          question: 'Seorang ASN mengetahui temannya sering pulang lebih cepat, tetapi tetap mengisi daftar hadir seolah bekerja penuh. Temannya meminta agar hal itu tidak dilaporkan karena sudah lama berteman. Sikap yang paling tepat adalah ....',
+          options: [
+            { text: 'Membiarkan karena hubungan pertemanan lebih penting daripada masalah kecil', isCorrect: false },
+            { text: 'Menasihati teman tersebut dan mendorongnya memperbaiki perilaku, serta melaporkan sesuai prosedur jika pelanggaran terus terjadi', isCorrect: true },
+            { text: 'Langsung menyebarkan pelanggaran tersebut ke grup kantor agar menjadi pelajaran bagi semua pegawai', isCorrect: false },
+            { text: 'Ikut melakukan hal yang sama karena aturan absensi ternyata mudah diakali', isCorrect: false },
+            { text: 'Menutupi pelanggaran karena tidak merugikan masyarakat secara langsung', isCorrect: false }
+          ],
+          explanation: 'Integritas menuntut kejujuran tanpa membiarkan pelanggaran meski dilakukan teman dekat, namun tetap ditangani secara etis (pembinaan terlebih dahulu, lalu prosedur resmi bila berlanjut).',
+          tip: 'Jangan mengorbankan integritas demi pertemanan, dan tempuh jalur yang etis.'
+        },
+        {
+          id: 'twk-15',
+          submateri: 'Integritas',
+          question: 'Dalam proses pengadaan barang, seorang pejabat mendapat tekanan dari atasannya untuk memenangkan perusahaan tertentu, padahal perusahaan lain memiliki penawaran lebih baik dan memenuhi syarat. Sikap yang paling menunjukkan integritas adalah ....',
+          options: [
+            { text: 'Mengikuti arahan atasan karena loyalitas kepada pimpinan adalah hal utama', isCorrect: false },
+            { text: 'Meminta perusahaan yang diarahkan atasan memperbaiki dokumen agar terlihat memenuhi syarat', isCorrect: false },
+            { text: 'Tetap menjalankan proses sesuai aturan, mendokumentasikan tekanan yang terjadi, dan melaporkannya melalui mekanisme yang tepat', isCorrect: true },
+            { text: 'Mengundurkan diri dari panitia tanpa memberi penjelasan agar tidak terlibat masalah', isCorrect: false },
+            { text: 'Menunda proses pengadaan sampai tekanan dari atasan berkurang', isCorrect: false }
+          ],
+          explanation: 'Integritas berarti menjaga objektivitas dan kepatuhan pada hukum di atas tekanan atasan, sekaligus mendokumentasikan dan melaporkannya lewat jalur resmi.',
+          tip: 'Loyalitas ASN adalah pada aturan dan kepentingan publik, bukan penyimpangan.'
+        },
+        {
+          id: 'twk-16',
+          submateri: 'Integritas',
+          question: 'Seorang pegawai diminta membuat laporan capaian program. Ia menemukan beberapa data belum mencapai target, tetapi atasannya meminta angka tersebut "dibuat lebih baik" agar laporan terlihat sukses. Sikap yang paling tepat adalah ....',
+          options: [
+            { text: 'Mengubah angka sesuai arahan atasan karena laporan hanya untuk kepentingan internal', isCorrect: false },
+            { text: 'Menolak memanipulasi data dan menyampaikan kondisi sebenarnya disertai analisis penyebab serta rekomendasi perbaikan', isCorrect: true },
+            { text: 'Menghapus bagian data yang belum mencapai target agar laporan terlihat netral', isCorrect: false },
+            { text: 'Membuat dua versi laporan, satu untuk atasan dan satu untuk arsip pribadi', isCorrect: false },
+            { text: 'Menyalahkan tim pelaksana agar dirinya tidak dianggap bertanggung jawab', isCorrect: false }
+          ],
+          explanation: 'Kejujuran menyajikan data adalah inti integritas. Data riil yang disertai analisis dan rekomendasi perbaikan jauh lebih bermanfaat bagi organisasi.',
+          tip: 'Tolak segala bentuk manipulasi data meskipun diminta atasan.'
+        },
+        {
+          id: 'twk-17',
+          submateri: 'Integritas',
+          question: 'Seorang pegawai bertugas menyeleksi penerima bantuan sosial. Ia menemukan nama keluarganya dalam daftar calon penerima, padahal kondisi ekonomi keluarganya tidak memenuhi kriteria. Sikap yang paling menunjukkan integritas adalah ....',
+          options: [
+            { text: 'Membiarkan nama tersebut karena keluarganya juga warga negara yang berhak dibantu', isCorrect: false },
+            { text: 'Menghapus semua nama keluarga dari daftar agar tidak dicurigai', isCorrect: false },
+            { text: 'Melaporkan potensi konflik kepentingan dan memastikan proses seleksi dilakukan berdasarkan kriteria yang objektif', isCorrect: true },
+            { text: 'Meminta anggota keluarga menerima bantuan lalu mengembalikannya secara pribadi', isCorrect: false },
+            { text: 'Mengganti nama penerima dengan kerabat lain tanpa prosedur resmi', isCorrect: false }
+          ],
+          explanation: 'Konflik kepentingan harus dibuka secara transparan dan diselesaikan sesuai kriteria objektif serta prosedur resmi.',
+          tip: 'Objektivitas dan keterbukaan adalah kunci menghadapi konflik kepentingan.'
+        },
+        {
+          id: 'twk-18',
+          submateri: 'Integritas',
+          question: 'Seorang pejabat publik selalu menyampaikan komitmen antikorupsi dalam pidato, tetapi dalam praktiknya memberi fasilitas khusus kepada kerabatnya dalam proyek pemerintah. Perilaku tersebut bertentangan dengan nilai integritas karena ....',
+          options: [
+            { text: 'Pejabat publik seharusnya tidak memiliki hubungan keluarga dengan pihak swasta', isCorrect: false },
+            { text: 'Integritas menuntut kesesuaian antara ucapan, tindakan, dan kepatuhan pada aturan', isCorrect: true },
+            { text: 'Komitmen antikorupsi cukup ditunjukkan melalui pidato kepada masyarakat', isCorrect: false },
+            { text: 'Kerabat pejabat tidak boleh mengikuti proyek pemerintah dalam kondisi apa pun', isCorrect: false },
+            { text: 'Pemberian fasilitas khusus boleh dilakukan jika proyek selesai tepat waktu', isCorrect: false }
+          ],
+          explanation: 'Inti integritas adalah keselarasan antara perkataan dan perbuatan yang berlandaskan kejujuran, keadilan, dan kepatuhan pada aturan.',
+          tip: 'Integritas = satunya kata dan perbuatan.'
+        },
+        {
+          id: 'twk-19',
+          submateri: 'Bela Negara',
+          question: 'Media internasional memberitakan kebakaran hutan di Indonesia dan mengkritik penanganannya yang dianggap lambat. Sebagai warga negara, sikap bela negara yang paling tepat adalah ....',
+          options: [
+            { text: 'Menunjukkan bukti upaya pemadaman dan pencegahan yang telah dilakukan, sambil menerima masukan konstruktif untuk perbaikan sistem ke depan', isCorrect: true },
+            { text: 'Membantah semua kritik karena negara lain tidak memahami kondisi geografis Indonesia', isCorrect: false },
+            { text: 'Menyalahkan perusahaan asing sebagai penyebab utama kebakaran hutan', isCorrect: false },
+            { text: 'Mengabaikan pemberitaan media asing karena itu urusan internal negara', isCorrect: false },
+            { text: 'Menganggap kebakaran hutan sebagai kejadian alami yang wajar terjadi', isCorrect: false }
+          ],
+          explanation: 'Bela negara modern berarti menjaga martabat bangsa secara objektif: menjelaskan upaya nyata yang telah dilakukan sekaligus terbuka terhadap masukan konstruktif.',
+          tip: 'Membela negara tidak berarti anti-kritik, melainkan objektif dan bertanggung jawab.'
+        },
+        {
+          id: 'twk-20',
+          submateri: 'Bela Negara',
+          question: 'Sebuah aplikasi gratis dari luar negeri meminta akses data pribadi secara berlebihan. Sebagai warga negara yang sadar bela negara di era digital, sikap yang paling tepat adalah ....',
+          options: [
+            { text: 'Menggunakan aplikasi tersebut karena gratis dan populer', isCorrect: false },
+            { text: 'Menolak semua teknologi asing karena pasti membahayakan negara', isCorrect: false },
+            { text: 'Membaca kebijakan privasi, membatasi akses data, dan menggunakan layanan digital secara bijak', isCorrect: true },
+            { text: 'Membagikan data palsu agar aplikasi tidak mendapat data asli', isCorrect: false },
+            { text: 'Mengajak semua orang memboikot teknologi digital', isCorrect: false }
+          ],
+          explanation: 'Keamanan data pribadi warga merupakan bagian dari ketahanan siber nasional. Sikap kritis dan bijak dalam membatasi izin akses data mencerminkan bela negara di era digital.',
+          tip: 'Kesadaran privasi dan keamanan siber adalah wujud bela negara modern.'
+        },
+        {
+          id: 'twk-21',
+          submateri: 'Bela Negara',
+          question: 'Ketika terjadi bencana gempa bumi di daerah lain, seorang warga ingin membantu tetapi tidak bisa datang langsung ke lokasi. Sikap bela negara yang paling tepat adalah ....',
+          options: [
+            { text: 'Tidak perlu membantu karena bantuan hanya berguna jika datang langsung', isCorrect: false },
+            { text: 'Menyebarkan semua informasi donasi yang ditemukan agar bantuan cepat terkumpul', isCorrect: false },
+            { text: 'Menyalurkan bantuan melalui lembaga terpercaya dan menyebarkan informasi yang sudah terverifikasi', isCorrect: true },
+            { text: 'Mengkritik pemerintah karena bencana seharusnya bisa dicegah sepenuhnya', isCorrect: false },
+            { text: 'Menunggu viral di media sosial sebelum memutuskan membantu', isCorrect: false }
+          ],
+          explanation: 'Solidaritas kemanusiaan sesama warga negara adalah wujud bela negara, yang harus disalurkan secara aman melalui lembaga tepercaya dan informasi terverifikasi.',
+          tip: 'Gabungkan kepedulian sosial dengan kehati-hatian verifikasi.'
+        },
+        {
+          id: 'twk-22',
+          submateri: 'Bela Negara',
+          question: 'Seorang pegawai negeri menemukan adanya celah keamanan pada sistem layanan publik digital yang dapat membahayakan data masyarakat. Sikap bela negara yang paling tepat adalah ....',
+          options: [
+            { text: 'Mengabaikan karena bukan bagian dari tugas utamanya', isCorrect: false },
+            { text: 'Menyebarkan celah tersebut di media sosial agar cepat diperbaiki', isCorrect: false },
+            { text: 'Melaporkan temuan melalui jalur resmi dan membantu proses perbaikan sesuai kewenangan', isCorrect: true },
+            { text: 'Memanfaatkan celah tersebut untuk membuktikan sistem lemah', isCorrect: false },
+            { text: 'Menyalahkan tim teknologi informasi tanpa memberikan bukti', isCorrect: false }
+          ],
+          explanation: 'Melindungi keamanan sistem layanan publik berarti menjaga data negara dan warga. Melapor lewat jalur resmi mencegah celah tersebut dieksploitasi pihak jahat.',
+          tip: 'Jangan pernah mengekspos kerentanan sistem secara terbuka di media sosial.'
+        },
+        {
+          id: 'twk-23',
+          submateri: 'Bela Negara',
+          question: 'Dalam sebuah diskusi publik, ada peserta menyatakan bahwa mencintai negara berarti tidak boleh mengkritik pemerintah. Tanggapan yang paling tepat adalah ....',
+          options: [
+            { text: 'Benar, karena kritik hanya akan melemahkan wibawa negara', isCorrect: false },
+            { text: 'Salah, karena warga negara boleh mengkritik secara bertanggung jawab demi perbaikan kehidupan berbangsa', isCorrect: true },
+            { text: 'Benar, karena pemerintah selalu mengetahui hal terbaik bagi rakyat', isCorrect: false },
+            { text: 'Salah, karena warga negara sebaiknya menolak semua kebijakan pemerintah', isCorrect: false },
+            { text: 'Benar, karena stabilitas lebih penting daripada kebebasan berpendapat', isCorrect: false }
+          ],
+          explanation: 'Cinta tanah air tidak identik dengan sikap membenarkan semua hal tanpa nalar. Kritik berbasis fakta dan sesuai koridor hukum adalah partisipasi warga negara yang sehat.',
+          tip: 'Kritik yang konstruktif dan taat hukum adalah bagian dari cinta tanah air.'
+        },
+        {
+          id: 'twk-24',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Dalam sidang organisasi terjadi perbedaan pendapat tajam antara dua kelompok. Langkah ketua rapat yang paling sesuai dengan prinsip demokrasi Pancasila adalah ....',
+          options: [
+            { text: 'Memilih pendapat kelompok mayoritas tanpa perlu mendengar kelompok lain', isCorrect: false },
+            { text: 'Mengambil keputusan sendiri agar rapat cepat selesai', isCorrect: false },
+            { text: 'Mengutamakan musyawarah untuk mencapai mufakat, lalu menggunakan pemungutan suara jika mufakat tidak tercapai', isCorrect: true },
+            { text: 'Menunda semua keputusan sampai tidak ada lagi perbedaan pendapat', isCorrect: false },
+            { text: 'Mengikuti pendapat kelompok yang paling berpengaruh', isCorrect: false }
+          ],
+          explanation: 'Sila keempat Pancasila menekankan musyawarah untuk mufakat sebagai prioritas utama, dan pemungutan suara (voting) yang adil sebagai mekanisme sah apabila mufakat tidak tercapai.',
+          tip: 'Urutan demokrasi Pancasila: musyawarah mufakat terlebih dahulu, baru voting.'
+        },
+        {
+          id: 'twk-25',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Pemerintah membuat program pembangunan ekonomi di wilayah terpencil agar akses pendidikan, kesehatan, dan infrastruktur meningkat. Program tersebut paling mencerminkan sila Pancasila yang berbunyi ....',
+          options: [
+            { text: 'Ketuhanan Yang Maha Esa', isCorrect: false },
+            { text: 'Kemanusiaan yang adil dan beradab', isCorrect: false },
+            { text: 'Persatuan Indonesia', isCorrect: false },
+            { text: 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan', isCorrect: false },
+            { text: 'Keadilan sosial bagi seluruh rakyat Indonesia', isCorrect: true }
+          ],
+          explanation: 'Upaya pemerataan pembangunan untuk mengurangi kesenjangan antarwilayah dan meningkatkan kesejahteraan masyarakat merupakan pengamalan langsung Sila Kelima Pancasila.',
+          tip: 'Kata kunci Sila ke-5: pemerataan, keadilan sosial, kesejahteraan rakyat.'
+        },
+        {
+          id: 'twk-26',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Dalam kehidupan berbangsa, Bhinneka Tunggal Ika memiliki peran penting karena ....',
+          options: [
+            { text: 'Menyamakan seluruh budaya daerah agar tidak menimbulkan perbedaan', isCorrect: false },
+            { text: 'Menghapus identitas lokal demi memperkuat identitas nasional', isCorrect: false },
+            { text: 'Menyatukan keberagaman suku, agama, ras, dan budaya dalam satu kesatuan bangsa', isCorrect: true },
+            { text: 'Mengutamakan budaya mayoritas sebagai simbol utama bangsa', isCorrect: false },
+            { text: 'Membatasi ekspresi budaya daerah yang berbeda dari budaya nasional', isCorrect: false }
+          ],
+          explanation: 'Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua—bukan menyeragamkan atau menghapus budaya daerah, melainkan menyatukannya dalam bingkai NKRI.',
+          tip: 'Persatuan Indonesia merangkul keberagaman, bukan menyeragamkan.'
+        },
+        {
+          id: 'twk-27',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Seorang warga menolak menaati putusan pengadilan karena merasa putusan tidak sesuai kepentingan kelompoknya. Sikap yang paling sesuai dengan prinsip negara hukum adalah ....',
+          options: [
+            { text: 'Membiarkan penolakan karena setiap kelompok berhak menentukan hukumnya sendiri', isCorrect: false },
+            { text: 'Menghormati putusan hukum dan menempuh upaya hukum yang tersedia jika merasa dirugikan', isCorrect: true },
+            { text: 'Mengabaikan pengadilan karena keadilan ditentukan oleh dukungan masyarakat', isCorrect: false },
+            { text: 'Mengajak massa menekan aparat agar putusan diubah', isCorrect: false },
+            { text: 'Menggunakan kekuatan kelompok untuk membatalkan keputusan secara langsung', isCorrect: false }
+          ],
+          explanation: 'Pasal 1 ayat (3) UUD 1945 menegaskan Indonesia adalah negara hukum. Keberatan atas putusan wajib ditempuh melalui mekanisme hukum (banding/kasasi/PK), bukan tekanan massa.',
+          tip: 'Negara hukum menuntut penyelesaian sengketa lewat jalur hukum resmi.'
+        },
+        {
+          id: 'twk-28',
+          submateri: 'Bahasa Indonesia',
+          question: 'Penulisan unsur berikut yang tepat sesuai kaidah huruf kapital EYD adalah ....',
+          options: [
+            { text: 'Undang-Undang Dasar 1945, Pancasila, Negara Kesatuan Republik Indonesia, Bhinneka Tunggal Ika, bahasa Indonesia', isCorrect: true },
+            { text: 'Undang-undang dasar 1945, Pancasila, negara kesatuan republik Indonesia, Bhinneka tunggal ika, Bahasa Indonesia', isCorrect: false },
+            { text: 'Undang-Undang Dasar 1945, pancasila, Negara kesatuan Republik Indonesia, Bhinneka Tunggal ika, bahasa indonesia', isCorrect: false },
+            { text: 'undang-undang Dasar 1945, Pancasila, Negara Kesatuan republik Indonesia, bhinneka Tunggal Ika, Bahasa indonesia', isCorrect: false },
+            { text: 'Undang-Undang dasar 1945, Pancasila, negara Kesatuan Republik Indonesia, Bhinneka tunggal Ika, bahasa Indonesia', isCorrect: false }
+          ],
+          explanation: 'Nama resmi dokumen/negara/semboyan ditulis kapital pada setiap unsur katanya (Undang-Undang Dasar 1945, Pancasila, Negara Kesatuan Republik Indonesia, Bhinneka Tunggal Ika), sedangkan "bahasa" pada "bahasa Indonesia" ditulis huruf kecil.',
+          tip: 'Ingat: kata "bahasa" dan "suku" ditulis huruf kecil, hanya nama bahasa/sukunya yang kapital (bahasa Indonesia, suku Sasak).'
+        },
+        {
+          id: 'twk-29',
+          submateri: 'Bahasa Indonesia',
+          question: 'Kalimat tidak efektif: "Para peserta seleksi CPNS harus mempersiapkan dokumen-dokumen yang diperlukan agar tidak mengalami kendala pada saat proses pendaftaran berlangsung." Perbaikan kalimat efektif yang paling tepat adalah ....',
+          options: [
+            { text: 'Para peserta seleksi CPNS harus mempersiapkan dokumen yang diperlukan agar tidak mengalami kendala saat pendaftaran.', isCorrect: true },
+            { text: 'Peserta-peserta seleksi CPNS harus mempersiapkan banyak dokumen-dokumen agar tidak mengalami kendala pada saat proses pendaftaran berlangsung.', isCorrect: false },
+            { text: 'Para peserta seleksi CPNS semuanya harus mempersiapkan dokumen-dokumen yang diperlukan agar tidak terkendala pada saat proses pendaftaran berlangsung.', isCorrect: false },
+            { text: 'Peserta seleksi CPNS harus mempersiapkan dokumen-dokumen yang banyak diperlukan agar proses pendaftaran tidak mengalami kendala berlangsung.', isCorrect: false },
+            { text: 'Para peserta seleksi CPNS harus mempersiapkan segala macam dokumen-dokumen yang diperlukan agar tidak mengalami kendala dalam proses berlangsungnya pendaftaran.', isCorrect: false }
+          ],
+          explanation: 'Kalimat efektif menghindari kejamakan ganda ("para ... dokumen-dokumen" atau "banyak dokumen-dokumen") serta meringkas frasa bertele-tele ("pada saat proses ... berlangsung" menjadi "saat pendaftaran").',
+          tip: 'Jangan menggandakan kata jamak (misal "para" + kata ulang, atau "banyak" + kata ulang).'
+        },
+        {
+          id: 'twk-30',
+          submateri: 'Bahasa Indonesia',
+          question: 'Perhatikan kalimat berikut: "Setiap warga negara memiliki hak untuk memperoleh pendidikan, namun juga memiliki kewajiban untuk menaati peraturan yang berlaku." Kata penghubung yang paling tepat menggantikan kata "namun" adalah ....',
+          options: [
+            { text: 'dan', isCorrect: true },
+            { text: 'tetapi', isCorrect: false },
+            { text: 'sehingga', isCorrect: false },
+            { text: 'karena', isCorrect: false },
+            { text: 'walaupun', isCorrect: false }
+          ],
+          explanation: 'Kalimat tersebut menyatakan dua hal yang setara/sejalan (hak dan kewajiban yang sama-sama dimiliki warga negara), bukan pertentangan. Jadi konjungsi yang tepat adalah "dan".',
+          tip: 'Uji hubungan makna antarklausa: penambahan (dan), pertentangan (namun/tetapi), sebab-akibat (karena/sehingga).'
         }
       ],
       TIU: [
@@ -242,8 +594,8 @@
             { text: 'Sebagian pegawai bagian keuangan tidak lulus pelatihan', isCorrect: false },
             { text: 'Tidak dapat ditarik kesimpulan', isCorrect: false }
           ],
-          explanation: 'Pegawai bagian keuangan yang lulus pelatihan otomatis termasuk kelompok yang mendapat sertifikat, sehingga kesimpulan yang pasti benar adalah "Sebagian pegawai bagian keuangan mendapat sertifikat". Pernyataan "sebagian lulus" dalam logika silogisme tidak menjamin ada yang tidak lulus.',
-          tip: 'Dalam logika formal, "sebagian A adalah B" berarti minimal satu A adalah B, bukan berarti pasti ada A yang bukan B.'
+          explanation: 'Pegawai bagian keuangan yang lulus pelatihan pasti termasuk kelompok yang mendapat sertifikat, sehingga sebagian pegawai bagian keuangan pasti mendapat sertifikat. Pernyataan "sebagian lulus" tidak menjamin ada yang tidak lulus.',
+          tip: 'Dalam logika formal, "sebagian A adalah B" tidak boleh disimpulkan menjadi "semua A adalah B" atau "sebagian A tidak B".'
         },
         {
           id: 'tiu-2',
@@ -256,8 +608,8 @@
             { text: 'Senin atau Rabu', isCorrect: false },
             { text: 'Tidak dapat ditentukan', isCorrect: false }
           ],
-          explanation: 'Karena rapat pengadaan tepat sehari setelah rapat anggaran, pasangan (Anggaran, Pengadaan) hanya mungkin berada di (Senin, Selasa) atau (Selasa, Rabu). Jika mengambil (Selasa, Rabu), maka rapat kepegawaian jatuh pada hari Senin—padahal syarat menyatakan rapat kepegawaian tidak dilaksanakan hari Senin. Jadi susunan yang sah adalah: Senin = Anggaran, Selasa = Pengadaan, Rabu = Kepegawaian.',
-          tip: 'Ikat terlebih dahulu dua kejadian yang berurutan (Anggaran → Pengadaan), lalu uji posisinya terhadap syarat larangan.'
+          explanation: 'Pasangan berurutan (Anggaran → Pengadaan) hanya bisa (Senin, Selasa) atau (Selasa, Rabu). Jika (Selasa, Rabu), kepegawaian jatuh hari Senin yang dilarang. Maka susunan sah: Senin = Anggaran, Selasa = Pengadaan, Rabu = Kepegawaian.',
+          tip: 'Ikat terlebih dahulu dua kejadian yang berurutan, lalu uji terhadap syarat larangan.'
         },
         {
           id: 'tiu-3',
@@ -270,8 +622,8 @@
             { text: '65', isCorrect: true },
             { text: '66', isCorrect: false }
           ],
-          explanation: 'Selisih antarsuku berturut-turut adalah +2, +4, +8, +16 (dikali 2 setiap langkah), sehingga selisih berikutnya adalah +32. Maka suku selanjutnya = 33 + 32 = 65. Pola ini juga dapat ditulis sebagai 2ⁿ + 1 (untuk n = 1, 2, 3, 4, 5, 6 → 2⁶ + 1 = 65).',
-          tip: 'Jika selisih antarsuku membesar cepat, cek rasio kelipatan pada selisihnya (+2, +4, +8, +16, ...).'
+          explanation: 'Selisih antarsuku adalah +2, +4, +8, +16 (dikali 2 tiap langkah), sehingga selisih berikutnya +32. Jadi 33 + 32 = 65 (atau pola 2ⁿ + 1).',
+          tip: 'Cek kelipatan pada selisih jika kenaikan angka makin cepat.'
         },
         {
           id: 'tiu-4',
@@ -284,8 +636,8 @@
             { text: 'x = 2y', isCorrect: false },
             { text: 'Hubungan tidak dapat ditentukan', isCorrect: false }
           ],
-          explanation: 'Nilai x = (15/100) × 240 = 36, sedangkan nilai y = (240/100) × 15 = 36. Jadi x = y. Sifat komutatif persentase: a% dari b selalu sama dengan b% dari a karena keduanya bernilai (a × b) / 100.',
-          tip: 'Gunakan trik cepat a% dari b = b% dari a agar soal perbandingan kuantitatif selesai dalam hitungan detik.'
+          explanation: 'x = (15/100) × 240 = 36 dan y = (240/100) × 15 = 36, sehingga x = y. Sifat komutatif persentase: a% dari b selalu sama dengan b% dari a.',
+          tip: 'Gunakan sifat a% × b = b% × a untuk menghemat waktu.'
         },
         {
           id: 'tiu-5',
@@ -298,8 +650,358 @@
             { text: '8 hari', isCorrect: false },
             { text: '9 hari', isCorrect: false }
           ],
-          explanation: 'Dalam 1 hari, keduanya menyelesaikan 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4 bagian pekerjaan. Dengan demikian seluruh laporan selesai dalam 4 hari. Logika cepat: waktu kerja bersama pasti lebih cepat daripada pekerja tercepat (6 hari).',
-          tip: 'Rumus cepat 2 pekerja bersama: (A × B) / (A + B) = (12 × 6) / (12 + 6) = 72 / 18 = 4 hari.'
+          explanation: 'Dalam 1 hari, keduanya menyelesaikan 1/12 + 1/6 = 3/12 = 1/4 bagian pekerjaan, sehingga selesai dalam 4 hari.',
+          tip: 'Rumus cepat 2 pekerja bersama: (A × B) / (A + B) = (12 × 6) / 18 = 4 hari.'
+        },
+        {
+          id: 'tiu-6',
+          submateri: 'Kemampuan Verbal — Silogisme',
+          question: 'Semua arsip digital mudah ditelusuri. Sebagian laporan tahunan merupakan arsip digital. Simpulan yang tepat adalah ....',
+          options: [
+            { text: 'Semua laporan tahunan mudah ditelusuri', isCorrect: false },
+            { text: 'Sebagian laporan tahunan mudah ditelusuri', isCorrect: true },
+            { text: 'Tidak ada laporan tahunan yang mudah ditelusuri', isCorrect: false },
+            { text: 'Sebagian arsip digital tidak mudah ditelusuri', isCorrect: false },
+            { text: 'Tidak dapat ditarik simpulan', isCorrect: false }
+          ],
+          explanation: 'Laporan tahunan yang termasuk arsip digital otomatis memiliki sifat mudah ditelusuri, sehingga sebagian laporan tahunan mudah ditelusuri.',
+          tip: 'Premis "sebagian" menghasilkan kesimpulan "sebagian".'
+        },
+        {
+          id: 'tiu-7',
+          submateri: 'Kemampuan Verbal — Silogisme',
+          question: 'Tidak ada pegawai jujur yang memanipulasi data. Sebagian pegawai bagian keuangan adalah pegawai yang jujur. Simpulan yang tepat adalah ....',
+          options: [
+            { text: 'Semua pegawai keuangan memanipulasi data', isCorrect: false },
+            { text: 'Sebagian pegawai keuangan memanipulasi data', isCorrect: false },
+            { text: 'Sebagian pegawai keuangan tidak memanipulasi data', isCorrect: true },
+            { text: 'Tidak ada pegawai keuangan yang jujur', isCorrect: false },
+            { text: 'Semua pegawai jujur bekerja di bagian keuangan', isCorrect: false }
+          ],
+          explanation: 'Sebagian pegawai bagian keuangan adalah pegawai jujur, dan pegawai jujur tidak memanipulasi data. Jadi sebagian pegawai keuangan tidak memanipulasi data.',
+          tip: 'Gabungkan himpunan irisan ("sebagian keuangan jujur") dengan sifat mutlak ("jujur → tidak memanipulasi").'
+        },
+        {
+          id: 'tiu-8',
+          submateri: 'Kemampuan Verbal — Silogisme',
+          question: 'Semua peserta pelatihan menerima modul. Sebagian pegawai mengikuti pelatihan. Kesimpulan yang tepat adalah ....',
+          options: [
+            { text: 'Semua pegawai menerima modul', isCorrect: false },
+            { text: 'Sebagian pegawai menerima modul', isCorrect: true },
+            { text: 'Tidak ada pegawai menerima modul', isCorrect: false },
+            { text: 'Semua penerima modul adalah pegawai', isCorrect: false },
+            { text: 'Sebagian peserta pelatihan bukan pegawai', isCorrect: false }
+          ],
+          explanation: 'Sebagian pegawai ikut pelatihan, dan semua peserta pelatihan mendapat modul, maka sebagian pegawai menerima modul.',
+          tip: 'Pastikan tidak memperluas "sebagian" menjadi "semua".'
+        },
+        {
+          id: 'tiu-9',
+          submateri: 'Kemampuan Verbal — Silogisme',
+          question: 'Tidak ada arsip rahasia yang boleh dibawa keluar ruangan. Dokumen X adalah arsip rahasia. Kesimpulan yang benar adalah ....',
+          options: [
+            { text: 'Dokumen X boleh dibawa keluar dengan izin', isCorrect: false },
+            { text: 'Dokumen X tidak boleh dibawa keluar ruangan', isCorrect: true },
+            { text: 'Sebagian arsip rahasia boleh dibawa keluar', isCorrect: false },
+            { text: 'Dokumen X bukan arsip', isCorrect: false },
+            { text: 'Tidak dapat disimpulkan', isCorrect: false }
+          ],
+          explanation: 'Aturan berlaku untuk seluruh arsip rahasia. Karena Dokumen X adalah arsip rahasia, maka Dokumen X tidak boleh dibawa keluar ruangan.',
+          tip: 'Gunakan hanya fakta pada premis tanpa menambah pengecualian sendiri.'
+        },
+        {
+          id: 'tiu-10',
+          submateri: 'Kemampuan Verbal — Penalaran Induktif / Silogisme',
+          question: 'Semua analis mampu mengolah data. Sebagian orang yang mampu mengolah data menguasai pemrograman. Kesimpulan yang pasti benar adalah ....',
+          options: [
+            { text: 'Semua analis menguasai pemrograman', isCorrect: false },
+            { text: 'Sebagian analis menguasai pemrograman', isCorrect: false },
+            { text: 'Semua programmer adalah analis', isCorrect: false },
+            { text: 'Tidak dapat dipastikan apakah analis menguasai pemrograman', isCorrect: true },
+            { text: 'Tidak ada analis yang menguasai pemrograman', isCorrect: false }
+          ],
+          explanation: 'Analis berada dalam kelompok pengolah data, namun tidak ada jaminan bahwa irisan "sebagian pengolah data yang menguasai pemrograman" mencakup analis.',
+          tip: 'Hati-hati dengan "middle term" yang tidak terdistribusi (dua premis tidak saling mengikat analis dengan pemrograman).'
+        },
+        {
+          id: 'tiu-11',
+          submateri: 'Kemampuan Verbal — Penalaran Induktif',
+          question: 'Jika sistem bermasalah, pelayanan menjadi lambat. Pelayanan hari ini lambat. Kesimpulan yang tepat adalah ....',
+          options: [
+            { text: 'Sistem pasti bermasalah', isCorrect: false },
+            { text: 'Sistem pasti normal', isCorrect: false },
+            { text: 'Pelayanan lambat pasti disebabkan sistem', isCorrect: false },
+            { text: 'Belum tentu sistem bermasalah', isCorrect: true },
+            { text: 'Sistem harus diganti', isCorrect: false }
+          ],
+          explanation: 'Pernyataan "Jika P maka Q" tidak berarti "Jika Q maka P". Pelayanan lambat bisa disebabkan faktor lain selain sistem bermasalah.',
+          tip: 'Dari "P → Q" dan "Q", kita tidak bisa menyimpulkan "P" (kesesatan affirming the consequent).'
+        },
+        {
+          id: 'tiu-12',
+          submateri: 'Kemampuan Verbal — Penalaran Analitis',
+          question: 'Lima pegawai—Arif, Bima, Citra, Dini, dan Eka—mendapat jadwal presentasi dari Senin sampai Jumat (satu orang per hari). Citra presentasi hari Rabu. Bima presentasi setelah Arif, tetapi sebelum Citra. Dini presentasi hari Jumat. Siapakah yang presentasi pada hari Senin?',
+          options: [
+            { text: 'Arif', isCorrect: true },
+            { text: 'Bima', isCorrect: false },
+            { text: 'Citra', isCorrect: false },
+            { text: 'Dini', isCorrect: false },
+            { text: 'Eka', isCorrect: false }
+          ],
+          explanation: 'Citra = Rabu, Dini = Jumat. Karena Bima setelah Arif dan sebelum Citra, maka Arif = Senin, Bima = Selasa (dan Eka = Kamis).',
+          tip: 'Isi slot hari yang sudah pasti terlebih dahulu pada tabel bantu.'
+        },
+        {
+          id: 'tiu-13',
+          submateri: 'Kemampuan Verbal — Penalaran Analitis',
+          question: 'Dalam perlombaan, Rani berperingkat lebih tinggi dari Sinta. Tia lebih rendah dari Rani, tetapi lebih tinggi dari Sinta. Uli lebih tinggi dari Rani. Vina lebih rendah dari Sinta. Siapakah yang berada di peringkat ketiga?',
+          options: [
+            { text: 'Rani', isCorrect: false },
+            { text: 'Sinta', isCorrect: false },
+            { text: 'Tia', isCorrect: true },
+            { text: 'Uli', isCorrect: false },
+            { text: 'Vina', isCorrect: false }
+          ],
+          explanation: 'Urutan dari tertinggi ke terendah: Uli > Rani > Tia > Sinta > Vina. Jadi peringkat ketiga adalah Tia.',
+          tip: 'Gunakan tanda ketidaksamaan (>) agar urutan tidak tertukar.'
+        },
+        {
+          id: 'tiu-14',
+          submateri: 'Kemampuan Verbal — Penalaran Analitis',
+          question: 'Rina, Sari, dan Tono bekerja pada hari berbeda: Senin, Selasa, dan Rabu. Rina tidak bekerja hari Senin. Sari bekerja sebelum Rina. Tono bekerja hari Rabu. Rina bekerja pada hari ....',
+          options: [
+            { text: 'Senin', isCorrect: false },
+            { text: 'Selasa', isCorrect: true },
+            { text: 'Rabu', isCorrect: false },
+            { text: 'Kamis', isCorrect: false },
+            { text: 'Tidak dapat ditentukan', isCorrect: false }
+          ],
+          explanation: 'Tono = Rabu. Rina bukan Senin, dan Sari sebelum Rina → Sari = Senin, Rina = Selasa.',
+          tip: 'Eliminasi hari yang sudah terisi dan terlarang.'
+        },
+        {
+          id: 'tiu-15',
+          submateri: 'Kemampuan Numerik — Deret Angka',
+          question: 'Angka yang tepat untuk melanjutkan deret: 4, 7, 13, 22, 34, ...',
+          options: [
+            { text: '44', isCorrect: false },
+            { text: '46', isCorrect: false },
+            { text: '47', isCorrect: false },
+            { text: '49', isCorrect: true },
+            { text: '52', isCorrect: false }
+          ],
+          explanation: 'Selisih berturut-turut: +3, +6, +9, +12. Selisih berikutnya +15 → 34 + 15 = 49.',
+          tip: 'Cek pola kelipatan 3 pada selisih antarsuku.'
+        },
+        {
+          id: 'tiu-16',
+          submateri: 'Kemampuan Numerik — Deret Angka',
+          question: 'Angka yang tepat untuk melanjutkan deret: 2, 6, 12, 20, 30, ...',
+          options: [
+            { text: '36', isCorrect: false },
+            { text: '40', isCorrect: false },
+            { text: '42', isCorrect: true },
+            { text: '44', isCorrect: false },
+            { text: '48', isCorrect: false }
+          ],
+          explanation: 'Selisihnya +4, +6, +8, +10, sehingga berikutnya +12 → 30 + 12 = 42 (juga merupakan hasil 6 × 7).',
+          tip: 'Deret 2, 6, 12, 20, 30 adalah perkalian dua bilangan berurutan: n(n+1).'
+        },
+        {
+          id: 'tiu-17',
+          submateri: 'Kemampuan Numerik — Deret Angka',
+          question: 'Lanjutkan deret angka berikut: 3, 5, 10, 12, 24, 26, ...',
+          options: [
+            { text: '28', isCorrect: false },
+            { text: '39', isCorrect: false },
+            { text: '48', isCorrect: false },
+            { text: '50', isCorrect: false },
+            { text: '52', isCorrect: true }
+          ],
+          explanation: 'Polanya bergantian +2 lalu ×2 (+2, ×2, +2, ×2, +2). Langkah berikutnya adalah 26 × 2 = 52.',
+          tip: 'Perhatikan pola operasi bergantian pada deret panjang.'
+        },
+        {
+          id: 'tiu-18',
+          submateri: 'Kemampuan Numerik — Deret Angka',
+          question: 'Tentukan angka selanjutnya pada deret dua jalur: 2, 8, 4, 10, 6, 12, 8, ...',
+          options: [
+            { text: '10', isCorrect: false },
+            { text: '12', isCorrect: false },
+            { text: '14', isCorrect: true },
+            { text: '16', isCorrect: false },
+            { text: '18', isCorrect: false }
+          ],
+          explanation: 'Posisi ganjil: 2, 4, 6, 8 (+2). Posisi genap: 8, 10, 12, ... (+2). Angka ke-8 berada di posisi genap → 12 + 2 = 14.',
+          tip: 'Jika angka naik-turun, pisahkan suku ganjil dan suku genap.'
+        },
+        {
+          id: 'tiu-19',
+          submateri: 'Kemampuan Numerik — Berhitung Cepat',
+          question: 'Hasil dari 998 × 1.002 adalah ....',
+          options: [
+            { text: '998.996', isCorrect: false },
+            { text: '999.996', isCorrect: true },
+            { text: '1.000.004', isCorrect: false },
+            { text: '1.001.996', isCorrect: false },
+            { text: '1.002.996', isCorrect: false }
+          ],
+          explanation: 'Gunakan identitas (a − b)(a + b) = a² − b²: (1.000 − 2)(1.000 + 2) = 1.000.000 − 4 = 999.996.',
+          tip: 'Cari bilangan bulat terdekat (1.000) untuk memakai selisih kuadrat.'
+        },
+        {
+          id: 'tiu-20',
+          submateri: 'Kemampuan Numerik — Berhitung Cepat',
+          question: 'Hasil dari 12,5% × 640 + 35% × 200 adalah ....',
+          options: [
+            { text: '130', isCorrect: false },
+            { text: '140', isCorrect: false },
+            { text: '150', isCorrect: true },
+            { text: '160', isCorrect: false },
+            { text: '170', isCorrect: false }
+          ],
+          explanation: '12,5% = 1/8, sehingga (1/8) × 640 = 80. Lalu 35% × 200 = 70. Total: 80 + 70 = 150.',
+          tip: 'Hafalkan pecahan istimewa: 12,5% = 1/8, 25% = 1/4, 37,5% = 3/8.'
+        },
+        {
+          id: 'tiu-21',
+          submateri: 'Kemampuan Numerik — Berhitung',
+          question: 'Jika 15% dari suatu bilangan adalah 45, bilangan tersebut adalah ....',
+          options: [
+            { text: '200', isCorrect: false },
+            { text: '250', isCorrect: false },
+            { text: '300', isCorrect: true },
+            { text: '350', isCorrect: false },
+            { text: '400', isCorrect: false }
+          ],
+          explanation: '15% × x = 45 → x = (45 × 100) / 15 = 3 × 100 = 300.',
+          tip: 'Bagi langsung 45 dengan 15 (= 3), lalu kalikan 100.'
+        },
+        {
+          id: 'tiu-22',
+          submateri: 'Kemampuan Numerik — Perbandingan Kuantitatif',
+          question: 'Jika P = 7² + 5 dan Q = 3³ × 2, maka hubungan P dan Q adalah ....',
+          options: [
+            { text: 'P > Q', isCorrect: false },
+            { text: 'P < Q', isCorrect: false },
+            { text: 'P = Q', isCorrect: true },
+            { text: 'P = 2Q', isCorrect: false },
+            { text: 'Tidak dapat ditentukan', isCorrect: false }
+          ],
+          explanation: 'P = 49 + 5 = 54, sedangkan Q = 27 × 2 = 54. Jadi P = Q.',
+          tip: 'Hitung nilai pangkatnya satu per satu dengan teliti.'
+        },
+        {
+          id: 'tiu-23',
+          submateri: 'Kemampuan Numerik — Perbandingan Berbalik Nilai',
+          question: 'Suatu pekerjaan dapat diselesaikan oleh 12 orang dalam waktu 15 hari. Jika kemampuan setiap pekerja sama, berapa hari yang diperlukan apabila dikerjakan oleh 18 orang?',
+          options: [
+            { text: '8 hari', isCorrect: false },
+            { text: '9 hari', isCorrect: false },
+            { text: '10 hari', isCorrect: true },
+            { text: '12 hari', isCorrect: false },
+            { text: '13 hari', isCorrect: false }
+          ],
+          explanation: 'Perbandingan berbalik nilai: 12 × 15 = 18 × x → 180 = 18x → x = 10 hari.',
+          tip: 'Pekerja dan waktu berbanding terbalik: kalikan lurus (pekerja₁ × hari₁ = pekerja₂ × hari₂).'
+        },
+        {
+          id: 'tiu-24',
+          submateri: 'Kemampuan Numerik — Soal Cerita',
+          question: 'Perbandingan jumlah peserta kelas A dan kelas B adalah 3 : 5, sedangkan perbandingan kelas B dan kelas C adalah 10 : 7. Jika total peserta ketiga kelas 460 orang, jumlah peserta kelas A adalah ....',
+          options: [
+            { text: '100 orang', isCorrect: false },
+            { text: '110 orang', isCorrect: false },
+            { text: '120 orang', isCorrect: true },
+            { text: '140 orang', isCorrect: false },
+            { text: '150 orang', isCorrect: false }
+          ],
+          explanation: 'Samakan rasio B menjadi 10: A : B = 6 : 10 dan B : C = 10 : 7, sehingga A : B : C = 6 : 10 : 7 (total 23 bagian). Nilai 1 bagian = 460 ÷ 23 = 20. Maka A = 6 × 20 = 120 orang.',
+          tip: 'Samakan variabel penghubung (B) sebelum menjumlahkan rasio.'
+        },
+        {
+          id: 'tiu-25',
+          submateri: 'Kemampuan Numerik — Soal Cerita',
+          question: 'Sebuah mobil menempuh 120 km dengan kecepatan 60 km/jam, lalu melanjutkan 180 km dengan kecepatan 90 km/jam. Berapa kecepatan rata-rata mobil selama seluruh perjalanan?',
+          options: [
+            { text: '70 km/jam', isCorrect: false },
+            { text: '72 km/jam', isCorrect: false },
+            { text: '75 km/jam', isCorrect: true },
+            { text: '80 km/jam', isCorrect: false },
+            { text: '85 km/jam', isCorrect: false }
+          ],
+          explanation: 'Waktu tempuh 1 = 120/60 = 2 jam; waktu tempuh 2 = 180/90 = 2 jam. Kecepatan rata-rata = Total Jarak / Total Waktu = (120 + 180) / (2 + 2) = 300 / 4 = 75 km/jam.',
+          tip: 'Kecepatan rata-rata selalu Total Jarak ÷ Total Waktu, bukan rata-rata aritmetika dua kecepatan.'
+        },
+        {
+          id: 'tiu-26',
+          submateri: 'Kemampuan Numerik — Soal Cerita',
+          question: 'Sebuah tas seharga Rp320.000 mendapat diskon 15%. Harga tas setelah diskon adalah ....',
+          options: [
+            { text: 'Rp256.000', isCorrect: false },
+            { text: 'Rp264.000', isCorrect: false },
+            { text: 'Rp272.000', isCorrect: true },
+            { text: 'Rp280.000', isCorrect: false },
+            { text: 'Rp288.000', isCorrect: false }
+          ],
+          explanation: 'Diskon = 15% × 320.000 = 48.000. Harga setelah diskon = 320.000 − 48.000 = Rp272.000.',
+          tip: 'Hitung 10% (32.000) + 5% (16.000) = 48.000, lalu kurangkan.'
+        },
+        {
+          id: 'tiu-27',
+          submateri: 'Kemampuan Numerik — Soal Cerita',
+          question: 'Rata-rata nilai 5 siswa adalah 78. Setelah nilai seorang siswa tambahan dimasukkan, rata-ratanya menjadi 80. Nilai siswa tambahan tersebut adalah ....',
+          options: [
+            { text: '82', isCorrect: false },
+            { text: '85', isCorrect: false },
+            { text: '88', isCorrect: false },
+            { text: '90', isCorrect: true },
+            { text: '92', isCorrect: false }
+          ],
+          explanation: 'Total nilai 5 siswa = 5 × 78 = 390. Total nilai 6 siswa = 6 × 80 = 480. Nilai siswa tambahan = 480 − 390 = 90.',
+          tip: 'Trik cepat: rata-rata baru (80) + kenaikan (2 × 5 siswa lama) = 80 + 10 = 90.'
+        },
+        {
+          id: 'tiu-28',
+          submateri: 'Kemampuan Figural — Serial',
+          question: 'Perhatikan pola arah berikut: ▲, ▶, ▼, ◀, ... Simbol yang tepat untuk melanjutkan pola adalah ....',
+          options: [
+            { text: '▲', isCorrect: true },
+            { text: '▶', isCorrect: false },
+            { text: '▼', isCorrect: false },
+            { text: '◀', isCorrect: false },
+            { text: '●', isCorrect: false }
+          ],
+          explanation: 'Setiap langkah berputar 90 derajat searah jarum jam: Atas → Kanan → Bawah → Kiri → kembali ke Atas (▲).',
+          tip: 'Amati arah rotasi (searah atau berlawanan jarum jam) dan besar sudut putarnya.'
+        },
+        {
+          id: 'tiu-29',
+          submateri: 'Kemampuan Figural — Serial',
+          question: 'Perhatikan pola berikut: ●, ○○, ●●●, ○○○○, ... Bentuk yang tepat untuk melanjutkan pola adalah ....',
+          options: [
+            { text: '●●●●●', isCorrect: true },
+            { text: '○○○○○', isCorrect: false },
+            { text: '●●●●', isCorrect: false },
+            { text: '○○○○', isCorrect: false },
+            { text: '●○●○●', isCorrect: false }
+          ],
+          explanation: 'Jumlah lingkaran bertambah 1 tiap langkah (1, 2, 3, 4 → 5) dan jenisnya bergantian antara penuh (●) dan kosong (○). Langkah ke-5 adalah 5 lingkaran penuh (●●●●●).',
+          tip: 'Pisahkan dua atribut pola: jumlah elemen dan jenis isiannya.'
+        },
+        {
+          id: 'tiu-30',
+          submateri: 'Kemampuan Figural — Analogi',
+          question: 'Perhatikan hubungan berikut: ↑ : → = ← : ....',
+          options: [
+            { text: '↑', isCorrect: true },
+            { text: '↓', isCorrect: false },
+            { text: '→', isCorrect: false },
+            { text: '←', isCorrect: false },
+            { text: '↖', isCorrect: false }
+          ],
+          explanation: 'Perubahan dari ↑ ke → adalah rotasi 90° searah jarum jam. Jika ← diputar 90° searah jarum jam, hasilnya menghadap ke atas (↑).',
+          tip: 'Terapkan transformasi rotasi yang persis sama pada pasangan kedua.'
         }
       ],
       TKP: [
@@ -314,8 +1016,8 @@
             { text: 'Meminta warga bertanya ke petugas lain', score: 1 },
             { text: 'Menerima berkas tanpa dokumen itu agar warga tidak kecewa', score: 1 }
           ],
-          explanation: 'Pilihan terbaik (5 poin) menunjukkan orientasi pelayanan publik yang solutif dan empatik tanpa melanggar prosedur/regulasi yang berlaku. Menerima berkas yang tidak lengkap tanpa dasar aturan justru melanggar SOP.',
-          tip: 'Pada soal TKP Pelayanan Publik, pilih jawaban yang membantu masyarakat secara maksimal namun tetap patuh pada prosedur resmi.'
+          explanation: 'Opsi bernilai 5 menunjukkan pelayanan publik yang solutif, empatik, dan tuntas tanpa melanggar prosedur. Menerima berkas tidak lengkap tanpa dasar aturan justru melanggar SOP.',
+          tip: 'Pilih jawaban yang membantu masyarakat secara maksimal namun tetap patuh pada prosedur.'
         },
         {
           id: 'tkp-2',
@@ -328,12 +1030,12 @@
             { text: 'Menunggu sampai unit itu mengirim data', score: 1 },
             { text: 'Memakai data tahun lalu agar laporan tetap selesai', score: 1 }
           ],
-          explanation: 'Pilihan terbaik (5 poin) membangun jejaring kerja melalui komunikasi aktif, kejelasan tujuan/tenggat, kesepakatan bersama, serta kesiapan berkolaborasi.',
-          tip: 'Hindari sikap pasif (menunggu), memanipulasi data (data tahun lalu), atau langsung mengadu sebelum berkomunikasi.'
+          explanation: 'Jejaring kerja yang baik dibangun lewat komunikasi langsung, kejelasan tenggat, kesepakatan bersama, serta kesiapan berkolaborasi.',
+          tip: 'Dahulukan komunikasi langsung dan kolaboratif sebelum mengadu.'
         },
         {
           id: 'tkp-3',
-          submateri: 'Adaptasi Teknologi Informasi & Komunikasi (TIK)',
+          submateri: 'Adaptasi TIK',
           question: 'Kantor Anda beralih ke aplikasi persuratan digital. Banyak rekan senior kesulitan memakainya. Sikap Anda ....',
           options: [
             { text: 'Mempelajari aplikasinya, lalu menawarkan diri membantu rekan yang kesulitan', score: 5 },
@@ -342,8 +1044,8 @@
             { text: 'Menyampaikan ke atasan bahwa aplikasi itu menyulitkan', score: 2 },
             { text: 'Tetap memakai cara manual karena lebih cepat bagi Anda', score: 1 }
           ],
-          explanation: 'Pilihan terbaik (5 poin) menunjukkan kesiapan beradaptasi cepat terhadap perkembangan TIK sekaligus mendukung rekan kerja agar transformasi digital berjalan lancar.',
-          tip: 'Pada aspek Adaptasi TIK (nomenklatur baru KepmenPANRB 674/2026), poin tertinggi menggabungkan inisiatif belajar mandiri dan membantu tim.'
+          explanation: 'Skor tertinggi menggabungkan kecepatan beradaptasi terhadap teknologi baru sekaligus kepedulian membantu rekan kerja agar organisasi bergerak bersama.',
+          tip: 'Pada aspek Adaptasi TIK, inisiatif belajar + membantu tim selalu bernilai tertinggi.'
         },
         {
           id: 'tkp-4',
@@ -356,8 +1058,8 @@
             { text: 'Meminta rekan mengerjakan tugas baru itu', score: 2 },
             { text: 'Menolak karena tugas sebelumnya belum selesai', score: 1 }
           ],
-          explanation: 'Profesionalisme berarti akuntabel terhadap seluruh amanah pekerjaan, termasuk mengomunikasikan beban kerja secara terbuka kepada atasan agar skala prioritas jelas dan kualitas tetap terjaga.',
-          tip: 'Komunikasi transparan mengenai prioritas kerja selalu bernilai lebih tinggi daripada mengerjakan asal-asalan atau menolak langsung.'
+          explanation: 'Profesionalisme berarti akuntabel atas semua tugas, termasuk mengomunikasikan beban kerja secara terbuka agar prioritas terkelola dengan baik.',
+          tip: 'Komunikasi transparan tentang prioritas lebih baik daripada mengerjakan seadanya.'
         },
         {
           id: 'tkp-5',
@@ -370,8 +1072,358 @@
             { text: 'Membalas dengan keras di grup agar rekan itu malu', score: 2 },
             { text: 'Mengabaikan karena itu urusan pribadi rekan tersebut', score: 1 }
           ],
-          explanation: 'Jawaban terbaik (5 poin) menegaskan penolakan terhadap paham intoleran/radikal secara bijak, persuasif, dan sesuai prosedur pengaduan instansi—bukan diam apatis ataupun memicu konflik terbuka.',
-          tip: 'Pada aspek Anti Radikalisme, ambil langkah tegas namun terukur dan sesuai jalur resmi instansi.'
+          explanation: 'Jawaban terbaik menolak ajakan intoleran secara tegas, persuasif, dan sesuai prosedur instansi—bukan diam apatis ataupun konfrontasi kasar.',
+          tip: 'Tegas menolak paham radikal melalui pendekatan persuasif dan jalur resmi.'
+        },
+        {
+          id: 'tkp-6',
+          submateri: 'Pelayanan Publik',
+          question: 'Seorang warga lanjut usia kesulitan memahami prosedur pengajuan dokumen secara daring, sementara antrean di belakangnya mulai panjang. Sikap Anda ....',
+          options: [
+            { text: 'Membantu prosesnya sambil menjelaskan langkah-langkah secara singkat', score: 5 },
+            { text: 'Memberikan petunjuk tertulis dan melanjutkan antrean', score: 4 },
+            { text: 'Meminta petugas keamanan membantunya', score: 3 },
+            { text: 'Memintanya datang kembali bersama anggota keluarga', score: 2 },
+            { text: 'Menyuruhnya menggunakan jasa pengetikan di luar kantor', score: 1 }
+          ],
+          explanation: 'Pelayanan publik yang ramah dan inklusif berarti membantu kelompok rentan menyelesaikan urusannya sekaligus mengedukasi secara ringkas agar antrean tetap berjalan.',
+          tip: 'Utamakan solusi langsung yang empatik dan edukatif.'
+        },
+        {
+          id: 'tkp-7',
+          submateri: 'Pelayanan Publik',
+          question: 'Seorang warga marah karena permohonannya belum selesai akibat gangguan sistem pusat. Sikap Anda ....',
+          options: [
+            { text: 'Mendengarkan keluhannya, menjelaskan kondisi, dan menawarkan tindak lanjut', score: 5 },
+            { text: 'Menjelaskan bahwa kesalahan bukan berasal dari unit Anda', score: 4 },
+            { text: 'Meminta warga menunggu tanpa memberikan kepastian', score: 3 },
+            { text: 'Memanggil petugas keamanan karena warga berbicara keras', score: 2 },
+            { text: 'Menyarankannya menyampaikan keluhan melalui media sosial', score: 1 }
+          ],
+          explanation: 'Menghadapi keluhan warga menuntut empati, penjelasan transparan, dan tawaran tindak lanjut yang memberi kepastian.',
+          tip: 'Mendengarkan + menjelaskan + memberi solusi tindak lanjut = skor 5.'
+        },
+        {
+          id: 'tkp-8',
+          submateri: 'Pelayanan Publik',
+          question: 'Anda mengetahui bahwa informasi syarat layanan di papan pengumuman kantor berbeda dengan informasi di situs resmi. Tindakan Anda ....',
+          options: [
+            { text: 'Mengonfirmasi informasi terbaru, lalu mengusulkan pembaruan kedua media', score: 5 },
+            { text: 'Menghapus informasi di papan tanpa berkoordinasi', score: 4 },
+            { text: 'Mengikuti informasi yang paling menguntungkan warga', score: 3 },
+            { text: 'Membiarkannya karena bukan tugas utama Anda', score: 2 },
+            { text: 'Menyuruh warga memilih informasi yang dianggap benar', score: 1 }
+          ],
+          explanation: 'Informasi pelayanan publik harus konsisten dan akurat. Konfirmasi dan koordinasi untuk pembaruan mencegah kebingungan warga.',
+          tip: 'Perbaiki sistem informasi layanan lewat koordinasi resmi.'
+        },
+        {
+          id: 'tkp-9',
+          submateri: 'Pelayanan Publik',
+          question: 'Seorang penyandang disabilitas datang ke kantor pelayanan yang belum memiliki jalur akses memadai. Tindakan Anda ....',
+          options: [
+            { text: 'Memberikan pelayanan yang dibutuhkan sekaligus melaporkan kebutuhan aksesibilitas', score: 5 },
+            { text: 'Meminta petugas membantunya masuk dan melayani kebutuhannya', score: 4 },
+            { text: 'Menyarankannya menggunakan layanan daring saja', score: 3 },
+            { text: 'Memintanya mengurus melalui perwakilan', score: 2 },
+            { text: 'Menunggu sampai ada petugas lain yang bersedia membantu', score: 1 }
+          ],
+          explanation: 'Skor tertinggi menyelesaikan kebutuhan warga saat ini secara setara sekaligus mendorong perbaikan fasilitas jangka panjang.',
+          tip: 'Layani langsung dengan baik + dorong perbaikan fasilitas.'
+        },
+        {
+          id: 'tkp-10',
+          submateri: 'Pelayanan Publik',
+          question: 'Rekan Anda melayani kenalannya lebih dahulu meskipun datang belakangan di loket antrean. Sikap Anda ....',
+          options: [
+            { text: 'Mengingatkan rekan secara pribadi dan memastikan antrean kembali tertib', score: 5 },
+            { text: 'Membiarkannya kali ini, lalu melapor tanpa berbicara dengannya', score: 4 },
+            { text: 'Memarahinya di depan warga lain', score: 3 },
+            { text: 'Diam karena urusan tersebut bukan tanggung jawab Anda', score: 2 },
+            { text: 'Ikut memberikan prioritas kepada kenalan sendiri', score: 1 }
+          ],
+          explanation: 'Pelayanan publik harus adil bagi semua warga. Mengingatkan rekan secara pribadi menjaga ketertiban tanpa mempermalukan di muka umum.',
+          tip: 'Tegur secara pribadi dan profesional untuk menjaga keadilan antrean.'
+        },
+        {
+          id: 'tkp-11',
+          submateri: 'Jejaring Kerja',
+          question: 'Anda ditugaskan dalam tim lintas unit. Salah satu anggota jarang merespons pesan sehingga pekerjaan terhambat. Tindakan Anda ....',
+          options: [
+            { text: 'Menghubunginya secara langsung untuk mengetahui kendala dan menyepakati cara koordinasi', score: 5 },
+            { text: 'Langsung melaporkannya kepada pimpinan', score: 4 },
+            { text: 'Mengambil alih seluruh tugasnya', score: 3 },
+            { text: 'Mengeluh kepada anggota tim lain', score: 2 },
+            { text: 'Mengeluarkannya dari grup', score: 1 }
+          ],
+          explanation: 'Komunikasi personal secara langsung membantu mengidentifikasi kendala nyata dan membangun kesepakatan kerja sebelum eskalasi.',
+          tip: 'Cari tahu akar kendala lewat komunikasi langsung terlebih dahulu.'
+        },
+        {
+          id: 'tkp-12',
+          submateri: 'Jejaring Kerja',
+          question: 'Dua unit kerja saling menyalahkan atas keterlambatan proyek, dan Anda bertindak sebagai penghubung. Sikap Anda ....',
+          options: [
+            { text: 'Mengumpulkan fakta, mempertemukan pihak terkait, dan menyusun rencana perbaikan', score: 5 },
+            { text: 'Menyampaikan kesalahan unit lain kepada pimpinan', score: 4 },
+            { text: 'Mengambil alih proyek tanpa persetujuan', score: 3 },
+            { text: 'Membiarkan kedua unit menyelesaikannya sendiri', score: 2 },
+            { text: 'Membela unit Anda sendiri', score: 1 }
+          ],
+          explanation: 'Sebagai penghubung, fokus utama adalah objektivitas fakta, mediasi, dan solusi perbaikan bersama agar proyek kembali berjalan.',
+          tip: 'Fokus pada fakta dan solusi kolaboratif, bukan saling menyalahkan.'
+        },
+        {
+          id: 'tkp-13',
+          submateri: 'Jejaring Kerja',
+          question: 'Rekan dari instansi lain meminta data untuk mendukung program bersama, tetapi sebagian data bersifat terbatas. Anda akan ....',
+          options: [
+            { text: 'Memeriksa kewenangan dan memberikan data yang dapat dibagikan secara resmi', score: 5 },
+            { text: 'Menolak permintaan tersebut tanpa penjelasan', score: 4 },
+            { text: 'Meminta rekan mencari data dari pegawai lain', score: 3 },
+            { text: 'Memberikan seluruh data demi menjaga hubungan', score: 2 },
+            { text: 'Mengirim data melalui akun pribadi agar lebih cepat', score: 1 }
+          ],
+          explanation: 'Kolaborasi antarinstansi tetap wajib mematuhi aturan keamanan informasi dan kewenangan akses data.',
+          tip: 'Kolaborasi berjalan seiring dengan kepatuhan pada klasifikasi data.'
+        },
+        {
+          id: 'tkp-14',
+          submateri: 'Jejaring Kerja',
+          question: 'Dalam rapat tim, ide rekan Anda diabaikan meskipun cukup relevan bagi penyelesaian masalah. Tindakan Anda ....',
+          options: [
+            { text: 'Mengangkat kembali idenya dan meminta tim mempertimbangkan manfaatnya', score: 5 },
+            { text: 'Membahas ide tersebut diam-diam setelah rapat', score: 4 },
+            { text: 'Membiarkan karena bukan ide Anda', score: 3 },
+            { text: 'Menyampaikan bahwa pimpinan tidak menghargai anggota', score: 2 },
+            { text: 'Mengklaim ide tersebut sebagai gagasan Anda', score: 1 }
+          ],
+          explanation: 'Mendukung ide baik rekan kerja di forum rapat memperkuat sinergi dan keterbukaan tim.',
+          tip: 'Apresiasi dan dukung gagasan positif anggota tim secara terbuka.'
+        },
+        {
+          id: 'tkp-15',
+          submateri: 'Jejaring Kerja',
+          question: 'Tim dari unit lain berhasil menjalankan program yang mirip dengan program unit Anda. Sikap terbaik adalah ....',
+          options: [
+            { text: 'Mempelajari praktik baik mereka dan menjajaki kolaborasi', score: 5 },
+            { text: 'Menunggu mereka menawarkan bantuan', score: 4 },
+            { text: 'Menyalin programnya tanpa berkomunikasi', score: 3 },
+            { text: 'Membandingkan hasil kedua tim secara terbuka', score: 2 },
+            { text: 'Menghindari kerja sama karena mereka pesaing', score: 1 }
+          ],
+          explanation: 'Belajar dari praktik baik (benchmarking) dan membuka ruang kolaborasi mempercepat peningkatan kinerja organisasi.',
+          tip: 'Unit lain adalah mitra sinergi, bukan pesaing.'
+        },
+        {
+          id: 'tkp-16',
+          submateri: 'Sosial Budaya',
+          question: 'Anda ditempatkan di daerah dengan kebiasaan budaya yang berbeda dari daerah asal Anda. Sikap Anda ....',
+          options: [
+            { text: 'Mempelajari budaya setempat dan beradaptasi selama tidak bertentangan dengan aturan', score: 5 },
+            { text: 'Mempertahankan kebiasaan sendiri tanpa menyesuaikan diri', score: 4 },
+            { text: 'Menghindari kegiatan masyarakat', score: 3 },
+            { text: 'Hanya bergaul dengan orang dari daerah yang sama', score: 2 },
+            { text: 'Membandingkan budaya setempat dengan daerah asal', score: 1 }
+          ],
+          explanation: 'Adaptasi sosial budaya yang baik ditunjukkan dengan kemauan belajar dan menghormati kearifan lokal selama selaras dengan aturan ASN.',
+          tip: 'Di mana bumi dipijak, di situ langit dijunjung (sesuai koridor aturan).'
+        },
+        {
+          id: 'tkp-17',
+          submateri: 'Sosial Budaya',
+          question: 'Seorang rekan kesulitan mengikuti kegiatan kantor karena jadwalnya bertepatan dengan waktu ibadah. Tindakan Anda ....',
+          options: [
+            { text: 'Mencari penyesuaian yang adil tanpa mengganggu tujuan kegiatan', score: 5 },
+            { text: 'Membatalkan seluruh kegiatan', score: 4 },
+            { text: 'Memintanya memilih salah satu', score: 3 },
+            { text: 'Memintanya tidak mengikuti kegiatan', score: 2 },
+            { text: 'Menyatakan bahwa urusan ibadah adalah masalah pribadi', score: 1 }
+          ],
+          explanation: 'Toleransi di lingkungan kerja diwujudkan lewat penyesuaian jadwal yang adil sehingga hak beribadah terpenuhi dan tujuan kerja tetap tercapai.',
+          tip: 'Cari solusi akomodatif yang adil bagi ibadah maupun kinerja.'
+        },
+        {
+          id: 'tkp-18',
+          submateri: 'Sosial Budaya',
+          question: 'Anda harus menyosialisasikan program kepada masyarakat yang memakai bahasa daerah dan kurang memahami istilah administratif. Langkah Anda ....',
+          options: [
+            { text: 'Menggunakan bahasa sederhana dan meminta bantuan penerjemah lokal jika diperlukan', score: 5 },
+            { text: 'Hanya menjelaskan kepada tokoh masyarakat', score: 4 },
+            { text: 'Tetap menggunakan bahasa formal sesuai dokumen', score: 3 },
+            { text: 'Membagikan dokumen lalu meminta warga membacanya sendiri', score: 2 },
+            { text: 'Membatalkan sosialisasi', score: 1 }
+          ],
+          explanation: 'Komunikasi publik yang inklusif menyesuaikan bahasa agar pesan program benar-benar dipahami masyarakat sasaran.',
+          tip: 'Sederhanakan bahasa dan libatkan pendamping/penerjemah lokal.'
+        },
+        {
+          id: 'tkp-19',
+          submateri: 'Sosial Budaya',
+          question: 'Seorang rekan baru memiliki keterbatasan fisik yang memengaruhi cara kerjanya. Sikap Anda ....',
+          options: [
+            { text: 'Menanyakan dukungan yang dibutuhkan dan membagi tugas secara adil', score: 5 },
+            { text: 'Memberi tugas yang sangat sedikit agar tidak membebani', score: 4 },
+            { text: 'Mengerjakan seluruh tugasnya', score: 3 },
+            { text: 'Membahas kondisinya dengan rekan lain', score: 2 },
+            { text: 'Menganggap ia tidak cocok berada di tim', score: 1 }
+          ],
+          explanation: 'Inklusivitas bukan berarti mengasihani secara berlebihan, melainkan menanyakan kebutuhan dukungan dan membagi peran secara adil sesuai kemampuan.',
+          tip: 'Hormati martabat rekan dengan berdiskusi langsung mengenai dukungan kerja.'
+        },
+        {
+          id: 'tkp-20',
+          submateri: 'Sosial Budaya',
+          question: 'Terjadi perbedaan pendapat antara kelompok usia muda dan senior dalam rapat warga. Tindakan Anda ....',
+          options: [
+            { text: 'Memfasilitasi dialog dan mencari titik temu berdasarkan kebutuhan bersama', score: 5 },
+            { text: 'Mendukung kelompok yang jumlahnya paling banyak', score: 4 },
+            { text: 'Menyerahkan keputusan kepada kelompok senior', score: 3 },
+            { text: 'Meminta kelompok muda mengalah', score: 2 },
+            { text: 'Menghentikan rapat tanpa keputusan', score: 1 }
+          ],
+          explanation: 'Memfasilitasi dialog antargenerasi berfokus pada kepentingan bersama dan menjaga kerukunan sosial.',
+          tip: 'Jadilah mediator yang berfokus pada kebutuhan bersama.'
+        },
+        {
+          id: 'tkp-21',
+          submateri: 'Adaptasi TIK',
+          question: 'Anda menerima surel yang meminta kata sandi akun kedinasan dengan alasan verifikasi sistem dan memakai logo instansi. Sikap Anda ....',
+          options: [
+            { text: 'Memverifikasi melalui kanal resmi serta melaporkannya sebagai potensi phishing', score: 5 },
+            { text: 'Mengabaikannya dan menghapus surel', score: 4 },
+            { text: 'Meneruskannya ke seluruh rekan agar berhati-hati', score: 3 },
+            { text: 'Membalas surel untuk meminta identitas pengirim', score: 2 },
+            { text: 'Memberikan kata sandi karena surel memakai logo instansi', score: 1 }
+          ],
+          explanation: 'Keamanan informasi ASN menuntut verifikasi ke kanal resmi TI dan pelaporan potensi serangan phishing agar pegawai lain ikut terlindungi.',
+          tip: 'Tidak ada sistem resmi yang meminta kata sandi lewat surel; laporkan phishing ke tim TI.'
+        },
+        {
+          id: 'tkp-22',
+          submateri: 'Adaptasi TIK',
+          question: 'Rekan kerja mengirim dokumen berisi data pribadi warga melalui grup pesan umum. Apa yang Anda lakukan?',
+          options: [
+            { text: 'Mengingatkannya, meminta dokumen dihapus, dan menggunakan kanal resmi yang aman', score: 5 },
+            { text: 'Meneruskan dokumen kepada atasan', score: 4 },
+            { text: 'Membiarkannya karena grup hanya berisi pegawai', score: 3 },
+            { text: 'Keluar dari grup', score: 2 },
+            { text: 'Mengunduhnya untuk berjaga-jaga', score: 1 }
+          ],
+          explanation: 'Perlindungan data pribadi warga adalah kewajiban hukum dan etika digital ASN. Meminta penghapusan dan mengarahkan ke kanal aman menyelesaikan masalah langsung.',
+          tip: 'Cegah kebocoran data pribadi dengan mengingatkan dan memindahkan ke kanal aman.'
+        },
+        {
+          id: 'tkp-23',
+          submateri: 'Adaptasi TIK',
+          question: 'Anda menemukan cara otomatisasi sederhana yang dapat mempercepat penyusunan laporan rutin di unit kerja. Apa yang sebaiknya dilakukan?',
+          options: [
+            { text: 'Menguji keakuratan, mendokumentasikan proses, lalu mengusulkannya kepada atasan', score: 5 },
+            { text: 'Langsung menggunakannya tanpa memberi tahu siapa pun', score: 4 },
+            { text: 'Membagikan aplikasi tersebut tanpa memeriksa keamanan', score: 3 },
+            { text: 'Mengabaikannya karena prosedur lama masih berjalan', score: 2 },
+            { text: 'Menyimpannya agar menjadi keunggulan pribadi', score: 1 }
+          ],
+          explanation: 'Inovasi kerja berbasis TIK bernilai optimal bila diuji keakuratan dan keamanannya terlebih dahulu, didokumentasikan, lalu diusulkan secara resmi agar bermanfaat bagi unit.',
+          tip: 'Uji akurasi + dokumentasi + usulkan resmi = inovasi TIK bertanggung jawab.'
+        },
+        {
+          id: 'tkp-24',
+          submateri: 'Adaptasi TIK',
+          question: 'Anda bekerja dari tempat umum dan perlu mengakses data internal kantor. Apa yang Anda lakukan?',
+          options: [
+            { text: 'Menggunakan koneksi aman dan menghindari membuka data sensitif di tempat terbuka', score: 5 },
+            { text: 'Menggunakan Wi-Fi publik karena lebih praktis', score: 4 },
+            { text: 'Meminjam hotspot orang yang tidak dikenal', score: 3 },
+            { text: 'Memfoto dokumen lalu mengaksesnya melalui galeri', score: 2 },
+            { text: 'Mengirim data ke surel pribadi agar mudah dibuka', score: 1 }
+          ],
+          explanation: 'Keamanan siber mensyaratkan koneksi terenkripsi/aman (seperti jaringan pribadi/VPN kantor) serta menjaga kerahasiaan layar dari pengamatan orang lain.',
+          tip: 'Hindari Wi-Fi publik terbuka dan surel pribadi untuk data internal.'
+        },
+        {
+          id: 'tkp-25',
+          submateri: 'Profesionalisme',
+          question: 'Anda menemukan kesalahan angka dalam laporan yang sudah terlanjur dikirim kepada pimpinan. Sikap Anda ....',
+          options: [
+            { text: 'Segera melaporkan kesalahan dan mengirimkan koreksi', score: 5 },
+            { text: 'Mengubah dokumen tanpa memberi tahu siapa pun', score: 4 },
+            { text: 'Menunggu sampai pimpinan bertanya', score: 3 },
+            { text: 'Diam karena belum ada yang menyadari', score: 2 },
+            { text: 'Menyalahkan rekan yang membantu menyusun laporan', score: 1 }
+          ],
+          explanation: 'Akuntabilitas profesional berarti mengakui kekeliruan secara cepat dan langsung menyediakan perbaikan yang akurat sebelum berdampak pada keputusan pimpinan.',
+          tip: 'Jangan menutupi kesalahan laporan; segera akui dan kirim revisi.'
+        },
+        {
+          id: 'tkp-26',
+          submateri: 'Profesionalisme',
+          question: 'Rekan kerja meminta Anda mengisi daftar hadirnya karena ia datang terlambat. Apa yang Anda lakukan?',
+          options: [
+            { text: 'Menolak dan mengingatkannya untuk melapor sesuai prosedur', score: 5 },
+            { text: 'Membiarkannya mengisi waktu kehadiran sendiri', score: 4 },
+            { text: 'Menceritakan permintaannya kepada seluruh rekan', score: 3 },
+            { text: 'Mengisi daftar hadir lalu memintanya tidak mengulang', score: 2 },
+            { text: 'Membantu karena ia teman dekat', score: 1 }
+          ],
+          explanation: 'Memalsukan absensi melanggar disiplin dan integritas ASN. Menolak dengan tegas dan mengarahkan pelaporan sesuai prosedur adalah sikap profesional.',
+          tip: 'Tolak segala bentuk titip absen meski oleh teman dekat.'
+        },
+        {
+          id: 'tkp-27',
+          submateri: 'Profesionalisme',
+          question: 'Saat bekerja dari rumah (WFH), tidak ada atasan yang mengawasi secara langsung. Sikap Anda ....',
+          options: [
+            { text: 'Menjalankan tugas sesuai target dan melaporkan progres secara berkala', score: 5 },
+            { text: 'Menunggu pesan dari atasan', score: 4 },
+            { text: 'Bekerja hanya saat diminta', score: 3 },
+            { text: 'Membiarkan rekan menyelesaikan pekerjaan kelompok', score: 2 },
+            { text: 'Mengurangi kualitas kerja karena tidak diawasi', score: 1 }
+          ],
+          explanation: 'Profesionalisme diukur dari kemandirian, disiplin mencapai target, dan komunikasi progres berkala tanpa perlu diawasi terus-menerus.',
+          tip: 'Mandiri berorientasi target dan proaktif melapor progres.'
+        },
+        {
+          id: 'tkp-28',
+          submateri: 'Anti Radikalisme',
+          question: 'Anda diundang mengikuti pertemuan yang menyebarkan gagasan kekerasan untuk mengubah sistem negara. Sikap Anda ....',
+          options: [
+            { text: 'Menolak, menjauh dari kegiatan tersebut, dan melaporkan jika terdapat ancaman nyata', score: 5 },
+            { text: 'Mengabaikannya tanpa tindakan apa pun', score: 4 },
+            { text: 'Diam-diam merekam seluruh peserta', score: 3 },
+            { text: 'Mengikuti pertemuan untuk mencari tahu', score: 2 },
+            { text: 'Mengajak teman ikut agar tidak sendirian', score: 1 }
+          ],
+          explanation: 'Sikap tegas menolak keterlibatan dalam paham kekerasan sekaligus melaporkan ancaman nyata kepada pihak berwenang melindungi keamanan negara dan masyarakat.',
+          tip: 'Jauhi kegiatan radikal dan laporkan bila ada potensi ancaman nyata.'
+        },
+        {
+          id: 'tkp-29',
+          submateri: 'Anti Radikalisme',
+          question: 'Anda menemukan selebaran provokatif bernuansa kebencian di lingkungan kantor. Apa yang Anda lakukan?',
+          options: [
+            { text: 'Mendokumentasikan seperlunya dan melaporkan melalui jalur resmi', score: 5 },
+            { text: 'Membuangnya tanpa memberi tahu siapa pun', score: 4 },
+            { text: 'Membagikannya ke grup agar semua orang tahu', score: 3 },
+            { text: 'Membawanya pulang sebagai koleksi', score: 2 },
+            { text: 'Menempelkannya kembali untuk melihat reaksi orang', score: 1 }
+          ],
+          explanation: 'Mendokumentasikan bukti seperlunya dan melaporkan melalui jalur resmi mencegah penyebaran provokasi sekaligus membantu pengamanan instansi menindaklanjuti.',
+          tip: 'Jangan ikut menyebarluaskan materi provokatif; laporkan lewat jalur resmi.'
+        },
+        {
+          id: 'tkp-30',
+          submateri: 'Anti Radikalisme',
+          question: 'Seorang rekan menolak bekerja sama dengan anggota tim yang berbeda keyakinan. Sebagai ketua tim, Anda ....',
+          options: [
+            { text: 'Menegaskan standar profesional, memfasilitasi dialog, dan memastikan tidak ada diskriminasi', score: 5 },
+            { text: 'Mengurangi tugas keduanya agar tidak berinteraksi', score: 4 },
+            { text: 'Membiarkan mereka menyelesaikan konflik sendiri', score: 3 },
+            { text: 'Membubarkan tim', score: 2 },
+            { text: 'Memindahkan anggota yang menjadi sasaran penolakan', score: 1 }
+          ],
+          explanation: 'Ketua tim wajib menegakkan prinsip nondiskriminasi dan profesionalisme ASN tanpa mengorbankan pihak yang menjadi sasaran penolakan.',
+          tip: 'Lindungi korban diskriminasi dan tegakkan standar kerja profesional.'
         }
       ]
     };
@@ -405,6 +1457,7 @@
 
     const LETTERS = ['A', 'B', 'C', 'D', 'E'];
     const SECTION_ORDER = ['TWK', 'TIU', 'TKP', 'SUMMARY'];
+    const QUESTIONS_PER_SECTION = 5;
 
     let state = {
       activeSection: 'TWK',
@@ -428,17 +1481,18 @@
       state.activeSection = 'TWK';
 
       ['TWK', 'TIU', 'TKP'].forEach(sec => {
-        const qs = shuffleArray(QUESTION_BANK[sec]).map(q => ({
+        // Acak seluruh bank 30 soal, lalu ambil 5 soal pertama
+        const picked = shuffleArray(QUESTION_BANK[sec]).slice(0, QUESTIONS_PER_SECTION);
+        state.shuffledSections[sec] = picked.map(q => ({
           ...q,
           section: sec,
           shuffledOptions: shuffleArray(q.options)
         }));
-        state.shuffledSections[sec] = qs;
       });
 
       renderAll();
       if (showNotice) {
-        showToast('Soal & pilihan jawaban berhasil diacak ulang!');
+        showToast('5 soal acak baru per bagian (dari bank 90 soal) siap dikerjakan!');
       }
     }
 
@@ -449,7 +1503,7 @@
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => {
         el.classList.add('hidden');
-      }, 2600);
+      }, 2800);
     }
 
     function getSectionStats(sec) {
@@ -467,7 +1521,7 @@
     }
 
     function selectAnswer(section, qId, optIdx) {
-      if (state.answers[qId]) return; // Terkunci setelah dijawab agar konsisten untuk belajar
+      if (state.answers[qId]) return;
       const q = state.shuffledSections[section].find(item => item.id === qId);
       if (!q) return;
 
@@ -553,6 +1607,7 @@
       pillEl.className = `px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide ${meta.pillClass}`;
       document.getElementById('section-rule').textContent = meta.rule;
       document.getElementById('section-title').textContent = meta.title;
+      document.getElementById('section-pool-info').textContent = `Menampilkan 5 soal acak dari ${QUESTION_BANK[section].length} soal di bank ${section}.`;
       document.getElementById('section-score-box').textContent = `${stats.score} / ${stats.maxScore}`;
 
       const qs = state.shuffledSections[section];
@@ -561,7 +1616,6 @@
         const isAnswered = Boolean(ans);
         const currentTab = state.activeInfoTab[q.id] || 'pembahasan';
 
-        // Cari jawaban benar / nilai 5
         let bestLetter = '';
         let bestText = '';
         if (section === 'TKP') {
@@ -629,7 +1683,11 @@
 
         let feedbackBlock = '';
         if (isAnswered) {
+          const selectedLetter = LETTERS[ans.selectedIdx];
+          const selectedText = q.shuffledOptions[ans.selectedIdx].text;
           let statusBanner = '';
+          let comparisonCards = '';
+
           if (section === 'TKP') {
             const p = ans.earnedScore;
             const color = p === 5
@@ -639,10 +1697,28 @@
                 : 'bg-rose-50 border-rose-200 text-rose-900';
             statusBanner = `
               <div class="px-4 py-2.5 rounded-xl border ${color} flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
-                <span>Pilihan Anda: Opsi ${LETTERS[ans.selectedIdx]} &rarr; Memperoleh ${p} Poin</span>
+                <span>Pilihan Anda: Opsi ${selectedLetter} &rarr; Memperoleh ${p} Poin</span>
                 <span>Poin Tertinggi (5): Opsi ${bestLetter}</span>
               </div>
             `;
+            comparisonCards = p === 5
+              ? `
+                <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-950">
+                  <span class="font-bold">Pilihan Anda (${selectedLetter} — 5 Poin):</span> ${selectedText}
+                </div>
+              `
+              : `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-800">
+                    <div class="font-bold text-indigo-700 mb-0.5">Pilihan Anda (${selectedLetter} — ${p} Poin):</div>
+                    <div>${selectedText}</div>
+                  </div>
+                  <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-950">
+                    <div class="font-bold text-emerald-800 mb-0.5">Opsi Optimal (${bestLetter} — 5 Poin):</div>
+                    <div>${bestText}</div>
+                  </div>
+                </div>
+              `;
           } else {
             const color = ans.isCorrect
               ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
@@ -655,6 +1731,24 @@
                 <span>${label}</span>
               </div>
             `;
+            comparisonCards = ans.isCorrect
+              ? `
+                <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-950">
+                  <span class="font-bold">Jawaban Anda Benar (${selectedLetter}):</span> ${selectedText}
+                </div>
+              `
+              : `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div class="p-3 rounded-lg bg-rose-50 border border-rose-200 text-xs text-rose-950">
+                    <div class="font-bold text-rose-800 mb-0.5">Jawaban yang Anda Pilih (${selectedLetter} — Salah):</div>
+                    <div>${selectedText}</div>
+                  </div>
+                  <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-950">
+                    <div class="font-bold text-emerald-800 mb-0.5">Jawaban yang Benar (${bestLetter}):</div>
+                    <div>${bestText}</div>
+                  </div>
+                </div>
+              `;
           }
 
           feedbackBlock = `
@@ -680,11 +1774,12 @@
                     Info Materi &amp; Skor
                   </button>
                 </div>
-                <div id="pane-pembahasan-${q.id}" class="p-4 bg-white text-xs sm:text-sm text-slate-700 space-y-2 ${currentTab === 'pembahasan' ? '' : 'hidden'}">
-                  <div class="font-semibold text-slate-900">
-                    Kunci / Opsi Optimal: <span class="text-emerald-700">${bestLetter}. ${bestText}</span>
+                <div id="pane-pembahasan-${q.id}" class="p-4 bg-white text-xs sm:text-sm text-slate-700 space-y-3 ${currentTab === 'pembahasan' ? '' : 'hidden'}">
+                  ${comparisonCards}
+                  <div>
+                    <div class="font-semibold text-slate-900 mb-1">Penjelasan:</div>
+                    <p class="leading-relaxed">${q.explanation}</p>
                   </div>
-                  <p class="leading-relaxed">${q.explanation}</p>
                   <div class="bg-indigo-50 border border-indigo-100 rounded-lg p-2.5 text-xs text-indigo-900">
                     <span class="font-semibold">Tips Belajar:</span> ${q.tip}
                   </div>
@@ -694,6 +1789,7 @@
                   <p><span class="font-semibold text-slate-900">Sub-materi Kisi-kisi 2026:</span> ${q.submateri}</p>
                   <p><span class="font-semibold text-slate-900">Aturan Penilaian:</span> ${meta.rule}</p>
                   <p><span class="font-semibold text-slate-900">Ambang Batas Asli:</span> ${meta.passingOfficial}</p>
+                  <p><span class="font-semibold text-slate-900">Bank Soal Bagian Ini:</span> 30 soal tersedia (dipilih 5 acak tiap sesi)</p>
                 </div>
               </div>
             </div>
@@ -778,7 +1874,7 @@
             <div class="text-xs uppercase tracking-wider font-semibold text-indigo-200">Ringkasan Hasil Pembelajaran</div>
             <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Total Skor: ${totalScore} / 75</h2>
             <p class="text-xs sm:text-sm text-indigo-100 mt-1">
-              ${totalAnswered} dari 15 soal telah dijawab pada sesi acak ini.
+              ${totalAnswered} dari 15 soal acak (diambil dari bank 90 soal) telah dijawab pada sesi ini.
             </p>
           </div>
           <button
