@@ -1,250 +1,859 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Ihzam Chaidir Aldy</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-        body {
-            font-family: 'Inter', sans-serif;
-            background: linear-gradient(-45deg, #f0f0f0, #e0eafc, #b6d3e8, #f0f0f0);
-            background-size: 400% 400%;
-            animation: gradient-animation 15s ease infinite;
-        }
-
-        @keyframes gradient-animation {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        .section {
-            display: none;
-            padding: 2rem 1rem;
-            min-height: 100vh;
-        }
-        .section.active {
-            display: block;
-        }
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 2rem;
-        }
-        @media (min-width: 768px) {
-            .grid-container {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-        .project-card {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan Soal SKD CPNS 2026 — TWK, TIU & TKP (Pembelajaran)</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .option-btn {
+      transition: all 0.16s ease;
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+    }
+    .fade-slide-in {
+      animation: fadeSlideIn 0.24s ease-out forwards;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
 </head>
-<body class="text-gray-800">
+<body class="min-h-screen flex flex-col antialiased">
+  <!-- Top Notice Banner -->
+  <div class="bg-amber-50 border-b border-amber-200 text-amber-900 text-xs sm:text-sm py-2 px-4 text-center">
+    <span class="font-semibold">Mode Pembelajaran:</span> Simulasi 15 soal SKD CPNS 2026 (5 TWK, 5 TIU, 5 TKP) berdasarkan kisi-kisi KepmenPANRB No. 674 Tahun 2026. Soal &amp; urutan opsi diacak otomatis setiap sesi.
+  </div>
 
-    <!-- Halaman Utama (Home) -->
-    <div id="home" class="section active p-8 md:p-12">
-        <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
-            <!-- Header -->
-            <div class="w-full flex flex-col md:flex-row items-center justify-between space-y-8 md:space-y-0 md:space-x-8 mb-12">
-                <div class="flex items-center space-x-4">
-                    <img src="profile.jpg" alt="Foto Profil" class="rounded-full w-24 h-24 md:w-32 md:h-32 object-cover border-4 border-[#3e2723]">
-                    <div class="text-left">
-                        <h1 class="text-3xl md:text-5xl font-bold">IHZAM CHAIDIR ALDY</h1>
-                        <p class="text-xl md:text-2xl text-[#8b5e3c] font-medium">Game Programmer & Aspiring Developer</p>
-                    </div>
-                </div>
-                <div class="text-center md:text-right space-y-1">
-                    <p class="text-sm">ihzam.aldy27@gmail.com</p>
-                    <a href="https://www.linkedin.com/in/ihzam-chaidir-aldy-007aa4113/" class="text-sm hover:underline">LinkedIn</a>
-                    <a href="https://github.com/ihzamaldy27" class="text-sm hover:underline">GitHub</a>
-                    <a href="https://ihzamaldy-27.itch.io/" class="text-sm hover:underline">Itch.io</a>
-                </div>
-            </div>
-            
-            <hr class="w-full border-t-2 border-[#8b5e3c] my-8">
-
-            <!-- Tentang & Motivasi -->
-            <div class="w-full text-left mb-12">
-                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-[#3e2723]">Tentang & Motivasi</h2>
-                <p class="text-lg leading-relaxed text-gray-700">
-                    Sebagai seorang game programmer dengan pengalaman lebih dari tiga tahun, saya bersemangat dalam menciptakan pengalaman digital yang interaktif dan menarik. Perjalanan saya telah membawa saya dari membangun game multiplayer dan simulasi VR hingga berkolaborasi dalam aplikasi dunia nyata. Saya didorong oleh keinginan untuk belajar, memecahkan masalah yang kompleks, dan mengeksplorasi bagaimana teknologi dapat menghubungkan orang. Saya sangat ingin bergabung dengan Apple Developer Academy untuk memperdalam keterampilan saya dalam ekosistem Apple, berkolaborasi dengan beragam pemikiran, dan berkontribusi untuk menciptakan solusi inovatif dan berdampak.
-                </p>
-            </div>
-
-            <!-- Bagian Proyek -->
-            <div class="w-full">
-                <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 text-[#3e2723]">Proyek Terpilih</h2>
-                <div class="grid-container">
-                    <div class="project-card cursor-pointer" data-target="tumbal">
-                        <img src="Tumbal.png" alt="Gambar Tumbal" class="rounded-lg shadow-md w-full h-auto object-cover">
-                    </div>
-                    <div class="project-card cursor-pointer" data-target="pari-harvest">
-                        <img src="PariHarvest.png" alt="Gambar Pari Harvest" class="rounded-lg shadow-md w-full h-auto object-cover">
-                    </div>
-                    <div class="project-card cursor-pointer" data-target="keep-breathing">
-                        <img src="KeepBreathing.png" alt="Gambar Keep Breathing" class="rounded-lg shadow-md w-full h-auto object-cover">
-                    </div>
-                    <div class="project-card cursor-pointer" data-target="tales-of-rama">
-                        <img src="TalesOfRama.png" alt="Gambar Tales of Rama" class="rounded-lg shadow-md w-full h-auto object-cover">
-                    </div>
-                </div>
-            </div>
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-sm shrink-0">
+          SKD
         </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">
+            Latihan Soal SKD CPNS 2026
+          </h1>
+          <p class="text-xs text-slate-500">
+            Terpisah per bagian: TWK (5) &bull; TIU (5) &bull; TKP (5)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="text-right hidden sm:block">
+          <div class="text-xs text-slate-500">Progres Belajar</div>
+          <div id="header-progress-text" class="text-sm font-bold text-indigo-700">0 / 15 Soal</div>
+        </div>
+        <button
+          id="btn-reshuffle"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Acak Ulang Soal</span>
+        </button>
+      </div>
     </div>
 
-    <!-- Halaman Detail Proyek (Tumbal) -->
-    <div id="tumbal" class="section p-8 md:p-12 bg-white">
-        <div class="max-w-4xl mx-auto">
-            <button class="mb-8 text-gray-600 hover:text-[#3e2723] transition-colors" onclick="showSection('home')">&larr; Kembali ke Beranda</button>
-            <div class="grid md:grid-cols-2 gap-8 items-start">
-                <div>
-                    <img src="Tumbal.png" alt="Gambar Tumbal" class="rounded-xl shadow-lg w-full">
-                </div>
-                <div class="space-y-6">
-                    <h1 class="text-4xl font-bold mb-1">TUMBAL (Multiplayer Horror Game)</h1>
-                    <p class="text-gray-500 mb-4">Tipe Proyek: Tugas Kelompok (Tugas Kuliah)</p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Sebuah game horor multipemain real-time di mana para pemain harus berkolaborasi untuk bertahan hidup melawan hantu.
-                    </p>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Peran & Dampak Saya:</h3>
-                        <p class="text-gray-700">
-                            Sebagai Game Programmer & spesialis Jaringan, saya mengimplementasikan arsitektur klien-server menggunakan Photon Engine. Pekerjaan saya memungkinkan interaksi real-time yang lancar antar pemain, yang sangat penting untuk pengalaman bermain yang kooperatif.
-                        </p>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Apa yang Saya Pelajari:</h3>
-                        <p class="text-gray-700">
-                            Proyek ini memperdalam pemahaman saya tentang tantangan sinkronisasi jaringan dalam game real-time dan mengajari saya cara mengelola status game di berbagai klien secara efektif.
-                        </p>
-                    </div>
-                </div>
-            </div>
+    <!-- Section Tabs -->
+    <div class="max-w-4xl mx-auto px-4 pb-2.5 flex items-center gap-1.5 overflow-x-auto">
+      <button type="button" data-section="TWK" class="section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer">
+        1. TWK <span id="badge-TWK" class="ml-1 px-1.5 py-0.5 rounded-full text-[11px]">0/5</span>
+      </button>
+      <button type="button" data-section="TIU" class="section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer">
+        2. TIU <span id="badge-TIU" class="ml-1 px-1.5 py-0.5 rounded-full text-[11px]">0/5</span>
+      </button>
+      <button type="button" data-section="TKP" class="section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer">
+        3. TKP <span id="badge-TKP" class="ml-1 px-1.5 py-0.5 rounded-full text-[11px]">0/5</span>
+      </button>
+      <button type="button" data-section="SUMMARY" class="section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer ml-auto">
+        Ringkasan Skor
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6">
+    <!-- Toast Notification -->
+    <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-slate-900 text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg"></div>
+
+    <!-- Section Info Bar -->
+    <div id="section-banner" class="mb-5 bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span id="section-pill" class="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide"></span>
+          <span class="text-xs text-slate-500" id="section-rule"></span>
         </div>
+        <h2 id="section-title" class="text-lg sm:text-xl font-bold text-slate-900 mt-1"></h2>
+      </div>
+      <div class="flex items-center gap-3 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 shrink-0">
+        <div>
+          <div class="text-[11px] text-slate-500 uppercase font-semibold">Skor Bagian Ini</div>
+          <div id="section-score-box" class="text-base font-extrabold text-slate-900">0 / 25</div>
+        </div>
+      </div>
     </div>
 
-    <!-- Halaman Detail Proyek (Pari Harvest) -->
-    <div id="pari-harvest" class="section p-8 md:p-12 bg-white">
-        <div class="max-w-4xl mx-auto">
-            <button class="mb-8 text-gray-600 hover:text-[#3e2723] transition-colors" onclick="showSection('home')">&larr; Kembali ke Beranda</button>
-            <div class="grid md:grid-cols-2 gap-8 items-start">
-                <div>
-                    <img src="PariHarvest.png" alt="Gambar Pari Harvest" class="rounded-xl shadow-lg w-full">
-                </div>
-                <div class="space-y-6">
-                    <h1 class="text-4xl font-bold mb-1">Pari Harvest (Virtual Reality)</h1>
-                    <p class="text-gray-500 mb-4">Tipe Proyek: Tugas Kelompok (Tugas Kuliah)</p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Sebuah game simulasi pertanian yang dikembangkan untuk Virtual Reality, memungkinkan pemain untuk mengalami menanam dan memanen tanaman secara imersif.
-                    </p>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Peran & Dampak Saya:</h3>
-                        <p class="text-gray-700">
-                            Sebagai Game Programmer, saya berfokus pada implementasi mekanik VR inti menggunakan Oculus Rift S SDK. Saya mengembangkan sistem untuk pergerakan pemain, interaksi alat, dan panen, menciptakan pengalaman VR yang intuitif dan menarik.
-                        </p>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Apa yang Saya Pelajari:</h3>
-                        <p class="text-gray-700">
-                            Saya mempelajari dasar-dasar pengembangan VR, termasuk mengoptimalkan kinerja dan merancang interaksi pengguna yang nyaman dan meminimalkan mabuk gerak.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Questions Container -->
+    <div id="questions-container" class="space-y-5"></div>
 
-    <!-- Halaman Detail Proyek (Keep Breathing) -->
-    <div id="keep-breathing" class="section p-8 md:p-12 bg-white">
-        <div class="max-w-4xl mx-auto">
-            <button class="mb-8 text-gray-600 hover:text-[#3e2723] transition-colors" onclick="showSection('home')">&larr; Kembali ke Beranda</button>
-            <div class="grid md:grid-cols-2 gap-8 items-start">
-                <div>
-                    <img src="KeepBreathing.png" alt="Gambar Keep Breathing" class="rounded-xl shadow-lg w-full">
-                </div>
-                <div class="space-y-6">
-                    <h1 class="text-4xl font-bold mb-1">Keep Breathing (PC)</h1>
-                    <p class="text-gray-500 mb-4">Tipe Proyek: Tugas Kelompok (Tugas Kuliah)</p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Sebuah game survival 3D di mana pemain harus mengelola sumber daya dan menavigasi lingkungan yang tidak ramah.
-                    </p>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Peran & Dampak Saya:</h3>
-                        <p class="text-gray-700">
-                            Saya memiliki peran ganda sebagai Game Programmer dan Sound Engineer. Saya mengimplementasikan mekanik survival dan juga merancang serta mengintegrasikan efek suara game dan audio ambien, yang sangat penting dalam menciptakan suasana tegang dan imersif.
-                        </p>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Apa yang Saya Pelajari:</h3>
-                        <p class="text-gray-700">
-                            Proyek ini menunjukkan kepada saya kekuatan kerja interdisipliner. Menyeimbangkan koding dengan desain suara mengajari saya bagaimana elemen teknis dan kreatif harus bekerja sama untuk menciptakan pengalaman pemain yang kohesif.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Summary Container -->
+    <div id="summary-container" class="hidden space-y-5"></div>
 
-    <!-- Halaman Detail Proyek (Tales of Rama) -->
-    <div id="tales-of-rama" class="section p-8 md:p-12 bg-white">
-        <div class="max-w-4xl mx-auto">
-            <button class="mb-8 text-gray-600 hover:text-[#3e2723] transition-colors" onclick="showSection('home')">&larr; Kembali ke Beranda</button>
-            <div class="grid md:grid-cols-2 gap-8 items-start">
-                <div>
-                    <img src="TalesOfRama.png" alt="Gambar Tales of Rama" class="rounded-xl shadow-lg w-full">
-                </div>
-                <div class="space-y-6">
-                    <h1 class="text-4xl font-bold mb-1">Tales of Rama (Digital Card Game)</h1>
-                    <p class="text-gray-500 mb-4">Tipe Proyek: Tugas Kelompok (Tugas Kuliah)</p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Sebuah game kartu digital untuk PC yang terinspirasi oleh karakter dan cerita dari epos Ramayana.
-                    </p>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Peran & Dampak Saya:</h3>
-                        <p class="text-gray-700">
-                            Sebagai Lead Game Programmer, saya merancang arsitektur game dan sistem kartu menggunakan ScriptableObjects. Ini membuat basis data kartu sangat skalabel dan mudah dimodifikasi oleh desainer kami, secara signifikan mempercepat alur kerja kami.
-                        </p>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Apa yang Saya Pelajari:</h3>
-                        <p class="text-gray-700">
-                            Proyek ini menunjukkan kepada saya kekuatan kerja interdisipliner. Menyeimbangkan koding dengan desain suara mengajari saya bagaimana elemen teknis dan kreatif harus bekerja sama untuk menciptakan pengalaman pemain yang kohesif.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- Section Bottom Navigation -->
+    <div id="section-footer-nav" class="mt-7 flex items-center justify-between gap-3 pt-4 border-t border-slate-200">
+      <button
+        id="btn-prev-section"
+        type="button"
+        class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-semibold transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+      >
+        &larr; Bagian Sebelumnya
+      </button>
+      <button
+        id="btn-next-section"
+        type="button"
+        class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer"
+      >
+        Bagian Berikutnya &rarr;
+      </button>
     </div>
+  </main>
 
-    <!-- JavaScript untuk Navigasi -->
-    <script>
-        function showSection(sectionId) {
-            document.querySelectorAll('.section').forEach(section => {
-                section.classList.remove('active');
-            });
-            document.getElementById(sectionId).classList.add('active');
-            window.scrollTo(0, 0); // Gulir ke atas halaman
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-10 py-5 px-4">
+    <div class="max-w-4xl mx-auto text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <p>
+        Dibuat khusus untuk pembelajaran SKD CPNS 2026 &bull; Mengacu pada kisi-kisi KepmenPANRB No. 674 Tahun 2026.
+      </p>
+      <p>
+        Sumber soal &amp; pembahasan:
+        <a href="https://www.drillo.id/blog/latihan-soal-skd-cpns-2026" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">
+          Drillo.id — Latihan Soal SKD CPNS 2026/2027
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Bank soal SKD CPNS 2026 (5 TWK, 5 TIU, 5 TKP = 15 Soal)
+    const QUESTION_BANK = {
+      TWK: [
+        {
+          id: 'twk-1',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Ketentuan bahwa lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika diatur dalam UUD 1945 ....',
+          options: [
+            { text: 'Pasal 35', isCorrect: false },
+            { text: 'Pasal 36', isCorrect: false },
+            { text: 'Pasal 36A', isCorrect: true },
+            { text: 'Pasal 36B', isCorrect: false },
+            { text: 'Pasal 36C', isCorrect: false }
+          ],
+          explanation: 'Pasal 35 UUD 1945 mengatur bendera negara, Pasal 36 mengatur bahasa negara, Pasal 36A mengatur lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, Pasal 36B mengatur lagu kebangsaan, dan Pasal 36C menyatakan ketentuan lebih lanjut diatur dengan undang-undang.',
+          tip: 'Hafalkan urutan Pasal 35 hingga 36C secara berurutan: Bendera (35), Bahasa (36), Lambang (36A), Lagu Kebangsaan (36B), dan Ketentuan Lanjutan (36C).'
+        },
+        {
+          id: 'twk-2',
+          submateri: 'Empat Konsensus Kebangsaan',
+          question: 'Rumusan Pancasila yang sah dan berlaku sebagai dasar negara tercantum dalam ....',
+          options: [
+            { text: 'Piagam Jakarta 22 Juni 1945', isCorrect: false },
+            { text: 'Pidato Ir. Soekarno 1 Juni 1945', isCorrect: false },
+            { text: 'Pembukaan UUD 1945 alinea keempat', isCorrect: true },
+            { text: 'Batang Tubuh UUD 1945 Pasal 1', isCorrect: false },
+            { text: 'Ketetapan MPR tentang Pancasila', isCorrect: false }
+          ],
+          explanation: 'Piagam Jakarta (22 Juni 1945) dan pidato Ir. Soekarno (1 Juni 1945) merupakan bagian dari sejarah perumusan Pancasila. Rumusan yang sah secara konstitusional dan berlaku sebagai dasar negara adalah yang tercantum dalam alinea keempat Pembukaan UUD 1945 yang disahkan PPKI pada 18 Agustus 1945.',
+          tip: 'Bedakan antara proses sejarah perumusan (1 Juni & 22 Juni 1945) dengan pengesahan konstitusional resmi oleh PPKI (18 Agustus 1945).'
+        },
+        {
+          id: 'twk-3',
+          submateri: 'Bela Negara',
+          question: 'Berikut yang tidak termasuk nilai dasar bela negara adalah ....',
+          options: [
+            { text: 'Cinta tanah air', isCorrect: false },
+            { text: 'Setia kepada Pancasila sebagai ideologi negara', isCorrect: false },
+            { text: 'Rela berkorban untuk bangsa dan negara', isCorrect: false },
+            { text: 'Memiliki kemampuan awal bela negara', isCorrect: false },
+            { text: 'Loyal kepada organisasi tempat bekerja di atas kepentingan negara', isCorrect: true }
+          ],
+          explanation: 'Berdasarkan UU Nomor 23 Tahun 2019, lima nilai dasar bela negara meliputi: (1) cinta tanah air, (2) sadar berbangsa dan bernegara, (3) setia pada Pancasila sebagai ideologi negara, (4) rela berkorban untuk bangsa dan negara, serta (5) kemampuan awal bela negara. Menempatkan loyalitas organisasi di atas kepentingan negara bertentangan dengan semangat bela negara.',
+          tip: 'Perhatikan kata kunci negatif ("tidak termasuk") pada soal TWK dan ingat 5 nilai dasar bela negara sesuai UU No. 23 Tahun 2019.'
+        },
+        {
+          id: 'twk-4',
+          submateri: 'Integritas',
+          question: 'Seorang ASN di bagian perizinan menerima bingkisan dari pemohon yang izinnya baru saja ia proses. Pemohon menyebutnya "sekadar ucapan terima kasih". Sikap yang mencerminkan integritas adalah ....',
+          options: [
+            { text: 'Menerima karena izinnya sudah selesai diproses', isCorrect: false },
+            { text: 'Menerima lalu membagikannya ke rekan satu bagian', isCorrect: false },
+            { text: 'Menolak dengan sopan dan, bila terpaksa diterima, melaporkannya sesuai ketentuan gratifikasi', isCorrect: true },
+            { text: 'Menerima asalkan nilainya kecil', isCorrect: false },
+            { text: 'Menyarankan pemohon memberikannya ke atasan', isCorrect: false }
+          ],
+          explanation: 'Setiap pemberian yang berkaitan dengan jabatan dan berlawanan dengan kewajiban/tugas ASN termasuk gratifikasi, terlepas dari besar kecilnya nilai maupun apakah layanan sudah selesai. Sikap berintegritas adalah menolak dengan sopan, atau melaporkannya ke KPK / Unit Pengendali Gratifikasi (UPG) instansi apabila dalam keadaan terpaksa tidak dapat menolak.',
+          tip: 'Dalam soal integritas ASN, gratifikasi tidak dibenarkan meskipun layanan sudah selesai atau nilainya kecil.'
+        },
+        {
+          id: 'twk-5',
+          submateri: 'Bahasa Indonesia',
+          question: 'Kata yang ditulis sesuai kaidah baku menurut KBBI adalah ....',
+          options: [
+            { text: 'Analisa', isCorrect: false },
+            { text: 'Apotik', isCorrect: false },
+            { text: 'Kwalitas', isCorrect: false },
+            { text: 'Praktek', isCorrect: false },
+            { text: 'Analisis', isCorrect: true }
+          ],
+          explanation: 'Menurut Kamus Besar Bahasa Indonesia (KBBI), bentuk kata baku yang benar adalah "analisis" (bukan analisa), "apotek" (bukan apotik), "kualitas" (bukan kwalitas), dan "praktik" (bukan praktek).',
+          tip: 'Aspek Bahasa Indonesia tetap diujikan pada TWK SKD CPNS 2026; biasakan mengecek pasangan kata serapan baku di KBBI.'
+        }
+      ],
+      TIU: [
+        {
+          id: 'tiu-1',
+          submateri: 'Kemampuan Verbal — Silogisme',
+          question: 'Semua pegawai yang lulus pelatihan mendapat sertifikat. Sebagian pegawai bagian keuangan lulus pelatihan. Kesimpulan yang pasti benar adalah ....',
+          options: [
+            { text: 'Semua pegawai bagian keuangan mendapat sertifikat', isCorrect: false },
+            { text: 'Sebagian pegawai bagian keuangan mendapat sertifikat', isCorrect: true },
+            { text: 'Semua pegawai yang mendapat sertifikat berasal dari bagian keuangan', isCorrect: false },
+            { text: 'Sebagian pegawai bagian keuangan tidak lulus pelatihan', isCorrect: false },
+            { text: 'Tidak dapat ditarik kesimpulan', isCorrect: false }
+          ],
+          explanation: 'Pegawai bagian keuangan yang lulus pelatihan otomatis termasuk kelompok yang mendapat sertifikat, sehingga kesimpulan yang pasti benar adalah "Sebagian pegawai bagian keuangan mendapat sertifikat". Pernyataan "sebagian lulus" dalam logika silogisme tidak menjamin ada yang tidak lulus.',
+          tip: 'Dalam logika formal, "sebagian A adalah B" berarti minimal satu A adalah B, bukan berarti pasti ada A yang bukan B.'
+        },
+        {
+          id: 'tiu-2',
+          submateri: 'Kemampuan Verbal — Penalaran Analitis',
+          question: 'Tiga rapat, yaitu rapat anggaran, kepegawaian, dan pengadaan, dijadwalkan pada Senin, Selasa, dan Rabu, satu rapat per hari. Rapat kepegawaian tidak dilaksanakan hari Senin. Rapat pengadaan dilaksanakan tepat sehari setelah rapat anggaran. Rapat kepegawaian dilaksanakan hari ....',
+          options: [
+            { text: 'Senin', isCorrect: false },
+            { text: 'Selasa', isCorrect: false },
+            { text: 'Rabu', isCorrect: true },
+            { text: 'Senin atau Rabu', isCorrect: false },
+            { text: 'Tidak dapat ditentukan', isCorrect: false }
+          ],
+          explanation: 'Karena rapat pengadaan tepat sehari setelah rapat anggaran, pasangan (Anggaran, Pengadaan) hanya mungkin berada di (Senin, Selasa) atau (Selasa, Rabu). Jika mengambil (Selasa, Rabu), maka rapat kepegawaian jatuh pada hari Senin—padahal syarat menyatakan rapat kepegawaian tidak dilaksanakan hari Senin. Jadi susunan yang sah adalah: Senin = Anggaran, Selasa = Pengadaan, Rabu = Kepegawaian.',
+          tip: 'Ikat terlebih dahulu dua kejadian yang berurutan (Anggaran → Pengadaan), lalu uji posisinya terhadap syarat larangan.'
+        },
+        {
+          id: 'tiu-3',
+          submateri: 'Kemampuan Numerik — Deret Angka',
+          question: 'Tentukan bilangan selanjutnya dari deret angka berikut: 3, 5, 9, 17, 33, ...',
+          options: [
+            { text: '49', isCorrect: false },
+            { text: '57', isCorrect: false },
+            { text: '63', isCorrect: false },
+            { text: '65', isCorrect: true },
+            { text: '66', isCorrect: false }
+          ],
+          explanation: 'Selisih antarsuku berturut-turut adalah +2, +4, +8, +16 (dikali 2 setiap langkah), sehingga selisih berikutnya adalah +32. Maka suku selanjutnya = 33 + 32 = 65. Pola ini juga dapat ditulis sebagai 2ⁿ + 1 (untuk n = 1, 2, 3, 4, 5, 6 → 2⁶ + 1 = 65).',
+          tip: 'Jika selisih antarsuku membesar cepat, cek rasio kelipatan pada selisihnya (+2, +4, +8, +16, ...).'
+        },
+        {
+          id: 'tiu-4',
+          submateri: 'Kemampuan Numerik — Perbandingan Kuantitatif',
+          question: 'Diketahui x adalah 15% dari 240 dan y adalah 240% dari 15. Hubungan yang tepat antara x dan y adalah ....',
+          options: [
+            { text: 'x > y', isCorrect: false },
+            { text: 'x < y', isCorrect: false },
+            { text: 'x = y', isCorrect: true },
+            { text: 'x = 2y', isCorrect: false },
+            { text: 'Hubungan tidak dapat ditentukan', isCorrect: false }
+          ],
+          explanation: 'Nilai x = (15/100) × 240 = 36, sedangkan nilai y = (240/100) × 15 = 36. Jadi x = y. Sifat komutatif persentase: a% dari b selalu sama dengan b% dari a karena keduanya bernilai (a × b) / 100.',
+          tip: 'Gunakan trik cepat a% dari b = b% dari a agar soal perbandingan kuantitatif selesai dalam hitungan detik.'
+        },
+        {
+          id: 'tiu-5',
+          submateri: 'Kemampuan Numerik — Soal Cerita',
+          question: 'Seorang staf dapat menyelesaikan input data sebuah laporan dalam 12 hari, sedangkan staf lain dapat menyelesaikannya dalam 6 hari. Jika keduanya bekerja bersama, laporan itu selesai dalam ....',
+          options: [
+            { text: '3 hari', isCorrect: false },
+            { text: '4 hari', isCorrect: true },
+            { text: '6 hari', isCorrect: false },
+            { text: '8 hari', isCorrect: false },
+            { text: '9 hari', isCorrect: false }
+          ],
+          explanation: 'Dalam 1 hari, keduanya menyelesaikan 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4 bagian pekerjaan. Dengan demikian seluruh laporan selesai dalam 4 hari. Logika cepat: waktu kerja bersama pasti lebih cepat daripada pekerja tercepat (6 hari).',
+          tip: 'Rumus cepat 2 pekerja bersama: (A × B) / (A + B) = (12 × 6) / (12 + 6) = 72 / 18 = 4 hari.'
+        }
+      ],
+      TKP: [
+        {
+          id: 'tkp-1',
+          submateri: 'Pelayanan Publik',
+          question: 'Sepuluh menit sebelum loket tutup, seorang warga datang mengurus berkas, tetapi satu dokumennya kurang. Warga itu datang dari jauh. Sikap Anda ....',
+          options: [
+            { text: 'Memeriksa berkasnya, menjelaskan dokumen yang kurang, dan menawarkan cara melengkapinya yang paling mudah, misalnya dikirim menyusul jika aturan membolehkan', score: 5 },
+            { text: 'Memberi daftar persyaratan tertulis lalu menutup loket', score: 3 },
+            { text: 'Menyampaikan bahwa loket hampir tutup dan memintanya datang lagi besok', score: 2 },
+            { text: 'Meminta warga bertanya ke petugas lain', score: 1 },
+            { text: 'Menerima berkas tanpa dokumen itu agar warga tidak kecewa', score: 1 }
+          ],
+          explanation: 'Pilihan terbaik (5 poin) menunjukkan orientasi pelayanan publik yang solutif dan empatik tanpa melanggar prosedur/regulasi yang berlaku. Menerima berkas yang tidak lengkap tanpa dasar aturan justru melanggar SOP.',
+          tip: 'Pada soal TKP Pelayanan Publik, pilih jawaban yang membantu masyarakat secara maksimal namun tetap patuh pada prosedur resmi.'
+        },
+        {
+          id: 'tkp-2',
+          submateri: 'Jejaring Kerja',
+          question: 'Tim Anda membutuhkan data dari unit lain untuk laporan yang tenggatnya minggu depan, tetapi unit itu dikenal lambat merespons. Sikap Anda ....',
+          options: [
+            { text: 'Menghubungi penanggung jawab data, menjelaskan kebutuhan dan tenggat, lalu menyepakati waktu kirim dan menawarkan bantuan jika perlu', score: 5 },
+            { text: 'Meminta rekan yang kenal dekat dengan unit itu untuk mendesak', score: 3 },
+            { text: 'Melaporkan keterlambatan unit itu ke atasan sejak awal', score: 2 },
+            { text: 'Menunggu sampai unit itu mengirim data', score: 1 },
+            { text: 'Memakai data tahun lalu agar laporan tetap selesai', score: 1 }
+          ],
+          explanation: 'Pilihan terbaik (5 poin) membangun jejaring kerja melalui komunikasi aktif, kejelasan tujuan/tenggat, kesepakatan bersama, serta kesiapan berkolaborasi.',
+          tip: 'Hindari sikap pasif (menunggu), memanipulasi data (data tahun lalu), atau langsung mengadu sebelum berkomunikasi.'
+        },
+        {
+          id: 'tkp-3',
+          submateri: 'Adaptasi Teknologi Informasi & Komunikasi (TIK)',
+          question: 'Kantor Anda beralih ke aplikasi persuratan digital. Banyak rekan senior kesulitan memakainya. Sikap Anda ....',
+          options: [
+            { text: 'Mempelajari aplikasinya, lalu menawarkan diri membantu rekan yang kesulitan', score: 5 },
+            { text: 'Memakai aplikasi untuk pekerjaan sendiri saja', score: 4 },
+            { text: 'Menunggu pelatihan resmi dari kantor sebelum memakainya', score: 3 },
+            { text: 'Menyampaikan ke atasan bahwa aplikasi itu menyulitkan', score: 2 },
+            { text: 'Tetap memakai cara manual karena lebih cepat bagi Anda', score: 1 }
+          ],
+          explanation: 'Pilihan terbaik (5 poin) menunjukkan kesiapan beradaptasi cepat terhadap perkembangan TIK sekaligus mendukung rekan kerja agar transformasi digital berjalan lancar.',
+          tip: 'Pada aspek Adaptasi TIK (nomenklatur baru KepmenPANRB 674/2026), poin tertinggi menggabungkan inisiatif belajar mandiri dan membantu tim.'
+        },
+        {
+          id: 'tkp-4',
+          submateri: 'Profesionalisme',
+          question: 'Atasan memberi tugas mendadak dengan tenggat besok pagi, padahal Anda sedang mengerjakan tugas lain yang juga penting. Sikap Anda ....',
+          options: [
+            { text: 'Menyampaikan kondisi pekerjaan saat ini ke atasan, meminta arahan prioritas, lalu menyelesaikan sesuai kesepakatan', score: 5 },
+            { text: 'Menerima dan menunda tugas sebelumnya tanpa memberi tahu siapa pun', score: 3 },
+            { text: 'Menerima lalu mengerjakan keduanya seadanya', score: 2 },
+            { text: 'Meminta rekan mengerjakan tugas baru itu', score: 2 },
+            { text: 'Menolak karena tugas sebelumnya belum selesai', score: 1 }
+          ],
+          explanation: 'Profesionalisme berarti akuntabel terhadap seluruh amanah pekerjaan, termasuk mengomunikasikan beban kerja secara terbuka kepada atasan agar skala prioritas jelas dan kualitas tetap terjaga.',
+          tip: 'Komunikasi transparan mengenai prioritas kerja selalu bernilai lebih tinggi daripada mengerjakan asal-asalan atau menolak langsung.'
+        },
+        {
+          id: 'tkp-5',
+          submateri: 'Anti Radikalisme',
+          question: 'Di grup percakapan kantor, seorang rekan membagikan konten yang mengajak menolak Pancasila dan menganggap kelompok lain sebagai musuh. Sikap Anda ....',
+          options: [
+            { text: 'Mengingatkan rekan itu secara baik-baik, dan bila berlanjut melaporkannya ke atasan atau saluran pengaduan instansi', score: 5 },
+            { text: 'Menanyakan sumber kontennya untuk memastikan kebenarannya', score: 3 },
+            { text: 'Keluar dari grup agar tidak ikut terseret', score: 2 },
+            { text: 'Membalas dengan keras di grup agar rekan itu malu', score: 2 },
+            { text: 'Mengabaikan karena itu urusan pribadi rekan tersebut', score: 1 }
+          ],
+          explanation: 'Jawaban terbaik (5 poin) menegaskan penolakan terhadap paham intoleran/radikal secara bijak, persuasif, dan sesuai prosedur pengaduan instansi—bukan diam apatis ataupun memicu konflik terbuka.',
+          tip: 'Pada aspek Anti Radikalisme, ambil langkah tegas namun terukur dan sesuai jalur resmi instansi.'
+        }
+      ]
+    };
+
+    const SECTION_META = {
+      TWK: {
+        title: 'Tes Wawasan Kebangsaan (TWK)',
+        pill: 'Bagian 1 • TWK',
+        pillClass: 'bg-rose-100 text-rose-800',
+        rule: 'Benar = +5 poin | Salah = 0 poin (Maks 25)',
+        passingApprox: 11,
+        passingOfficial: '65 / 150 (KepmenPANRB 674/2026)'
+      },
+      TIU: {
+        title: 'Tes Intelegensia Umum (TIU)',
+        pill: 'Bagian 2 • TIU',
+        pillClass: 'bg-sky-100 text-sky-800',
+        rule: 'Benar = +5 poin | Salah = 0 poin (Maks 25)',
+        passingApprox: 12,
+        passingOfficial: '80 / 175 (KepmenPANRB 674/2026)'
+      },
+      TKP: {
+        title: 'Tes Karakteristik Pribadi (TKP)',
+        pill: 'Bagian 3 • TKP',
+        pillClass: 'bg-emerald-100 text-emerald-800',
+        rule: 'Setiap opsi bernilai 1–5 poin (Maks 25)',
+        passingApprox: 19,
+        passingOfficial: '166 / 225 (KepmenPANRB 674/2026)'
+      }
+    };
+
+    const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+    const SECTION_ORDER = ['TWK', 'TIU', 'TKP', 'SUMMARY'];
+
+    let state = {
+      activeSection: 'TWK',
+      shuffledSections: { TWK: [], TIU: [], TKP: [] },
+      answers: {},      // { [questionId]: { selectedIdx, earnedScore, isCorrect } }
+      activeInfoTab: {} // { [questionId]: 'pembahasan' | 'info' }
+    };
+
+    function shuffleArray(arr) {
+      const copy = arr.map(item => ({ ...item }));
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function initSession(showNotice = false) {
+      state.answers = {};
+      state.activeInfoTab = {};
+      state.activeSection = 'TWK';
+
+      ['TWK', 'TIU', 'TKP'].forEach(sec => {
+        const qs = shuffleArray(QUESTION_BANK[sec]).map(q => ({
+          ...q,
+          section: sec,
+          shuffledOptions: shuffleArray(q.options)
+        }));
+        state.shuffledSections[sec] = qs;
+      });
+
+      renderAll();
+      if (showNotice) {
+        showToast('Soal & pilihan jawaban berhasil diacak ulang!');
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 2600);
+    }
+
+    function getSectionStats(sec) {
+      const qs = state.shuffledSections[sec];
+      let answered = 0;
+      let score = 0;
+      qs.forEach(q => {
+        const ans = state.answers[q.id];
+        if (ans) {
+          answered += 1;
+          score += ans.earnedScore;
+        }
+      });
+      return { answered, total: qs.length, score, maxScore: qs.length * 5 };
+    }
+
+    function selectAnswer(section, qId, optIdx) {
+      if (state.answers[qId]) return; // Terkunci setelah dijawab agar konsisten untuk belajar
+      const q = state.shuffledSections[section].find(item => item.id === qId);
+      if (!q) return;
+
+      const opt = q.shuffledOptions[optIdx];
+      let earnedScore = 0;
+      let isCorrect = false;
+
+      if (section === 'TKP') {
+        earnedScore = opt.score;
+        isCorrect = opt.score === 5;
+      } else {
+        isCorrect = Boolean(opt.isCorrect);
+        earnedScore = isCorrect ? 5 : 0;
+      }
+
+      state.answers[qId] = { selectedIdx: optIdx, earnedScore, isCorrect };
+      state.activeInfoTab[qId] = 'pembahasan';
+
+      renderAll();
+    }
+
+    function switchInfoTab(qId, tabName) {
+      state.activeInfoTab[qId] = tabName;
+      const tabPembahasan = document.getElementById(`tab-btn-pembahasan-${qId}`);
+      const tabInfo = document.getElementById(`tab-btn-info-${qId}`);
+      const panePembahasan = document.getElementById(`pane-pembahasan-${qId}`);
+      const paneInfo = document.getElementById(`pane-info-${qId}`);
+
+      if (!tabPembahasan || !tabInfo || !panePembahasan || !paneInfo) return;
+
+      if (tabName === 'pembahasan') {
+        tabPembahasan.className = 'px-3.5 py-2 text-xs sm:text-sm font-semibold border-b-2 border-indigo-600 text-indigo-700 bg-white rounded-tl-lg cursor-pointer';
+        tabInfo.className = 'px-3.5 py-2 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer';
+        panePembahasan.classList.remove('hidden');
+        paneInfo.classList.add('hidden');
+      } else {
+        tabInfo.className = 'px-3.5 py-2 text-xs sm:text-sm font-semibold border-b-2 border-indigo-600 text-indigo-700 bg-white cursor-pointer';
+        tabPembahasan.className = 'px-3.5 py-2 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer';
+        paneInfo.classList.remove('hidden');
+        panePembahasan.classList.add('hidden');
+      }
+    }
+
+    function renderHeaderAndTabs() {
+      const twk = getSectionStats('TWK');
+      const tiu = getSectionStats('TIU');
+      const tkp = getSectionStats('TKP');
+      const totalAnswered = twk.answered + tiu.answered + tkp.answered;
+
+      document.getElementById('header-progress-text').textContent = `${totalAnswered} / 15 Soal`;
+      document.getElementById('badge-TWK').textContent = `${twk.answered}/5`;
+      document.getElementById('badge-TIU').textContent = `${tiu.answered}/5`;
+      document.getElementById('badge-TKP').textContent = `${tkp.answered}/5`;
+
+      document.querySelectorAll('.section-tab').forEach(btn => {
+        const sec = btn.getAttribute('data-section');
+        const isActive = sec === state.activeSection;
+        const badge = btn.querySelector('span');
+
+        if (isActive) {
+          btn.className = 'section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-indigo-600 text-white shadow-sm';
+          if (badge) badge.className = 'ml-1 px-1.5 py-0.5 rounded-full text-[11px] bg-indigo-500 text-white';
+        } else {
+          btn.className = 'section-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200';
+          if (badge) badge.className = 'ml-1 px-1.5 py-0.5 rounded-full text-[11px] bg-white text-slate-600';
+        }
+      });
+    }
+
+    function renderQuestions(section) {
+      const banner = document.getElementById('section-banner');
+      const qContainer = document.getElementById('questions-container');
+      const sumContainer = document.getElementById('summary-container');
+
+      banner.classList.remove('hidden');
+      qContainer.classList.remove('hidden');
+      sumContainer.classList.add('hidden');
+
+      const meta = SECTION_META[section];
+      const stats = getSectionStats(section);
+      const pillEl = document.getElementById('section-pill');
+      pillEl.textContent = meta.pill;
+      pillEl.className = `px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide ${meta.pillClass}`;
+      document.getElementById('section-rule').textContent = meta.rule;
+      document.getElementById('section-title').textContent = meta.title;
+      document.getElementById('section-score-box').textContent = `${stats.score} / ${stats.maxScore}`;
+
+      const qs = state.shuffledSections[section];
+      qContainer.innerHTML = qs.map((q, idx) => {
+        const ans = state.answers[q.id];
+        const isAnswered = Boolean(ans);
+        const currentTab = state.activeInfoTab[q.id] || 'pembahasan';
+
+        // Cari jawaban benar / nilai 5
+        let bestLetter = '';
+        let bestText = '';
+        if (section === 'TKP') {
+          const bestIdx = q.shuffledOptions.findIndex(o => o.score === 5);
+          bestLetter = LETTERS[bestIdx];
+          bestText = q.shuffledOptions[bestIdx].text;
+        } else {
+          const bestIdx = q.shuffledOptions.findIndex(o => o.isCorrect);
+          bestLetter = LETTERS[bestIdx];
+          bestText = q.shuffledOptions[bestIdx].text;
         }
 
-        document.addEventListener('DOMContentLoaded', () => {
-            const projectCards = document.querySelectorAll('.project-card');
-            projectCards.forEach(card => {
-                card.addEventListener('click', () => {
-                    const targetId = card.dataset.target;
-                    showSection(targetId);
-                });
-            });
-        });
-    </script>
+        const optionsHtml = q.shuffledOptions.map((opt, optIdx) => {
+          const letter = LETTERS[optIdx];
+          let btnClass = 'border-slate-200 bg-white hover:border-indigo-400 hover:bg-indigo-50/40 text-slate-800';
+          let badgeRight = '';
 
+          if (isAnswered) {
+            const isSelected = ans.selectedIdx === optIdx;
+            if (section === 'TKP') {
+              const isBest = opt.score === 5;
+              if (isSelected && isBest) {
+                btnClass = 'border-emerald-500 bg-emerald-50 text-emerald-950 ring-1 ring-emerald-500';
+              } else if (isSelected) {
+                btnClass = 'border-indigo-500 bg-indigo-50 text-indigo-950 ring-1 ring-indigo-500';
+              } else if (isBest) {
+                btnClass = 'border-emerald-300 bg-emerald-50/60 text-emerald-900';
+              } else {
+                btnClass = 'border-slate-200 bg-slate-50 text-slate-500';
+              }
+              const scorePillClass = opt.score === 5
+                ? 'bg-emerald-600 text-white'
+                : opt.score >= 3
+                  ? 'bg-amber-100 text-amber-800'
+                  : 'bg-slate-200 text-slate-700';
+              badgeRight = `<span class="ml-auto shrink-0 px-2 py-0.5 rounded-md text-xs font-bold ${scorePillClass}">${opt.score} Poin</span>`;
+            } else {
+              if (opt.isCorrect) {
+                btnClass = 'border-emerald-500 bg-emerald-50 text-emerald-950 ring-1 ring-emerald-500';
+                badgeRight = `<span class="ml-auto shrink-0 px-2 py-0.5 rounded-md text-xs font-bold bg-emerald-600 text-white">Benar</span>`;
+              } else if (isSelected && !opt.isCorrect) {
+                btnClass = 'border-rose-500 bg-rose-50 text-rose-950 ring-1 ring-rose-500';
+                badgeRight = `<span class="ml-auto shrink-0 px-2 py-0.5 rounded-md text-xs font-bold bg-rose-600 text-white">Pilihan Anda</span>`;
+              } else {
+                btnClass = 'border-slate-200 bg-slate-50 text-slate-500';
+              }
+            }
+          }
+
+          return `
+            <button
+              type="button"
+              ${isAnswered ? 'disabled' : ''}
+              onclick="selectAnswer('${section}', '${q.id}', ${optIdx})"
+              class="option-btn w-full text-left px-3.5 py-3 rounded-xl border flex items-start gap-3 ${btnClass} ${isAnswered ? 'cursor-default' : 'cursor-pointer'}"
+            >
+              <span class="w-6 h-6 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                ${letter}
+              </span>
+              <span class="text-sm leading-relaxed flex-1">${opt.text}</span>
+              ${badgeRight}
+            </button>
+          `;
+        }).join('');
+
+        let feedbackBlock = '';
+        if (isAnswered) {
+          let statusBanner = '';
+          if (section === 'TKP') {
+            const p = ans.earnedScore;
+            const color = p === 5
+              ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
+              : p >= 3
+                ? 'bg-amber-50 border-amber-200 text-amber-900'
+                : 'bg-rose-50 border-rose-200 text-rose-900';
+            statusBanner = `
+              <div class="px-4 py-2.5 rounded-xl border ${color} flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
+                <span>Pilihan Anda: Opsi ${LETTERS[ans.selectedIdx]} &rarr; Memperoleh ${p} Poin</span>
+                <span>Poin Tertinggi (5): Opsi ${bestLetter}</span>
+              </div>
+            `;
+          } else {
+            const color = ans.isCorrect
+              ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
+              : 'bg-rose-50 border-rose-200 text-rose-900';
+            const label = ans.isCorrect
+              ? 'Benar! (+5 Poin)'
+              : `Salah (0 Poin) &bull; Jawaban Benar: Opsi ${bestLetter}`;
+            statusBanner = `
+              <div class="px-4 py-2.5 rounded-xl border ${color} flex items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
+                <span>${label}</span>
+              </div>
+            `;
+          }
+
+          feedbackBlock = `
+            <div class="mt-4 pt-4 border-t border-slate-200 space-y-3 fade-slide-in">
+              ${statusBanner}
+              <!-- Bottom Info/Explanation Tabs -->
+              <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
+                <div class="flex items-center bg-slate-100 border-b border-slate-200">
+                  <button
+                    id="tab-btn-pembahasan-${q.id}"
+                    type="button"
+                    onclick="switchInfoTab('${q.id}', 'pembahasan')"
+                    class="${currentTab === 'pembahasan' ? 'px-3.5 py-2 text-xs sm:text-sm font-semibold border-b-2 border-indigo-600 text-indigo-700 bg-white rounded-tl-lg' : 'px-3.5 py-2 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800'} cursor-pointer"
+                  >
+                    Pembahasan Jawaban
+                  </button>
+                  <button
+                    id="tab-btn-info-${q.id}"
+                    type="button"
+                    onclick="switchInfoTab('${q.id}', 'info')"
+                    class="${currentTab === 'info' ? 'px-3.5 py-2 text-xs sm:text-sm font-semibold border-b-2 border-indigo-600 text-indigo-700 bg-white' : 'px-3.5 py-2 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800'} cursor-pointer"
+                  >
+                    Info Materi &amp; Skor
+                  </button>
+                </div>
+                <div id="pane-pembahasan-${q.id}" class="p-4 bg-white text-xs sm:text-sm text-slate-700 space-y-2 ${currentTab === 'pembahasan' ? '' : 'hidden'}">
+                  <div class="font-semibold text-slate-900">
+                    Kunci / Opsi Optimal: <span class="text-emerald-700">${bestLetter}. ${bestText}</span>
+                  </div>
+                  <p class="leading-relaxed">${q.explanation}</p>
+                  <div class="bg-indigo-50 border border-indigo-100 rounded-lg p-2.5 text-xs text-indigo-900">
+                    <span class="font-semibold">Tips Belajar:</span> ${q.tip}
+                  </div>
+                </div>
+                <div id="pane-info-${q.id}" class="p-4 bg-white text-xs sm:text-sm text-slate-700 space-y-1.5 ${currentTab === 'info' ? '' : 'hidden'}">
+                  <p><span class="font-semibold text-slate-900">Subtes:</span> ${meta.title}</p>
+                  <p><span class="font-semibold text-slate-900">Sub-materi Kisi-kisi 2026:</span> ${q.submateri}</p>
+                  <p><span class="font-semibold text-slate-900">Aturan Penilaian:</span> ${meta.rule}</p>
+                  <p><span class="font-semibold text-slate-900">Ambang Batas Asli:</span> ${meta.passingOfficial}</p>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg">
+                Soal ${idx + 1} dari 5 (${section})
+              </span>
+              <span class="text-xs text-slate-500 font-medium">${q.submateri}</span>
+            </div>
+            <p class="text-sm sm:text-base font-medium text-slate-900 leading-relaxed mb-4">
+              ${q.question}
+            </p>
+            <div class="space-y-2.5">
+              ${optionsHtml}
+            </div>
+            ${feedbackBlock}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderSummary() {
+      document.getElementById('section-banner').classList.add('hidden');
+      document.getElementById('questions-container').classList.add('hidden');
+      const sumContainer = document.getElementById('summary-container');
+      sumContainer.classList.remove('hidden');
+
+      const twk = getSectionStats('TWK');
+      const tiu = getSectionStats('TIU');
+      const tkp = getSectionStats('TKP');
+      const totalScore = twk.score + tiu.score + tkp.score;
+      const totalAnswered = twk.answered + tiu.answered + tkp.answered;
+
+      const cards = [
+        { key: 'TWK', stats: twk, target: SECTION_META.TWK.passingApprox, official: '65 / 150' },
+        { key: 'TIU', stats: tiu, target: SECTION_META.TIU.passingApprox, official: '80 / 175' },
+        { key: 'TKP', stats: tkp, target: SECTION_META.TKP.passingApprox, official: '166 / 225' }
+      ].map(item => {
+        const passed = item.stats.score >= item.target;
+        const statusText = item.stats.answered < 5
+          ? `Belum selesai (${item.stats.answered}/5)`
+          : passed
+            ? 'Memenuhi patokan konversi'
+            : 'Perlu latihan tambahan';
+        const statusColor = item.stats.answered < 5
+          ? 'bg-slate-100 text-slate-700'
+          : passed
+            ? 'bg-emerald-100 text-emerald-800'
+            : 'bg-amber-100 text-amber-800';
+
+        return `
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${SECTION_META[item.key].pillClass}">${item.key}</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded-md ${statusColor}">${statusText}</span>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold text-slate-900">${item.stats.score} <span class="text-base font-medium text-slate-400">/ 25</span></div>
+              <p class="text-xs text-slate-500 mt-1">
+                Patokan konversi 5 soal: &ge; ${item.target} (setara ambang batas resmi ${item.official})
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="setSection('${item.key}')"
+              class="w-full py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-700 transition cursor-pointer"
+            >
+              Review Soal ${item.key}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      sumContainer.innerHTML = `
+        <div class="bg-indigo-600 text-white rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-indigo-200">Ringkasan Hasil Pembelajaran</div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Total Skor: ${totalScore} / 75</h2>
+            <p class="text-xs sm:text-sm text-indigo-100 mt-1">
+              ${totalAnswered} dari 15 soal telah dijawab pada sesi acak ini.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="initSession(true)"
+            class="px-4 py-2.5 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 text-sm font-bold shadow-sm transition cursor-pointer shrink-0"
+          >
+            Acak Ulang &amp; Latihan Lagi
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          ${cards}
+        </div>
+      `;
+    }
+
+    function setSection(sec) {
+      state.activeSection = sec;
+      renderAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderFooterNav() {
+      const idx = SECTION_ORDER.indexOf(state.activeSection);
+      const prevBtn = document.getElementById('btn-prev-section');
+      const nextBtn = document.getElementById('btn-next-section');
+
+      prevBtn.disabled = idx <= 0;
+      if (idx >= SECTION_ORDER.length - 1) {
+        nextBtn.textContent = 'Acak Ulang Soal';
+      } else if (SECTION_ORDER[idx + 1] === 'SUMMARY') {
+        nextBtn.textContent = 'Lihat Ringkasan Skor →';
+      } else {
+        nextBtn.textContent = `Lanjut ke ${SECTION_ORDER[idx + 1]} →`;
+      }
+    }
+
+    function renderAll() {
+      renderHeaderAndTabs();
+      if (state.activeSection === 'SUMMARY') {
+        renderSummary();
+      } else {
+        renderQuestions(state.activeSection);
+      }
+      renderFooterNav();
+    }
+
+    document.querySelectorAll('.section-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        setSection(btn.getAttribute('data-section'));
+      });
+    });
+
+    document.getElementById('btn-reshuffle').addEventListener('click', () => {
+      initSession(true);
+    });
+
+    document.getElementById('btn-prev-section').addEventListener('click', () => {
+      const idx = SECTION_ORDER.indexOf(state.activeSection);
+      if (idx > 0) setSection(SECTION_ORDER[idx - 1]);
+    });
+
+    document.getElementById('btn-next-section').addEventListener('click', () => {
+      const idx = SECTION_ORDER.indexOf(state.activeSection);
+      if (idx < SECTION_ORDER.length - 1) {
+        setSection(SECTION_ORDER[idx + 1]);
+      } else {
+        initSession(true);
+      }
+    });
+
+    window.onload = () => {
+      initSession(false);
+    };
+  </script>
 </body>
 </html>
